@@ -1,0 +1,2088 @@
+{
+  "business": "Sample Remodeling Co",
+  "version": "sample-1",
+  "location": "Example Metro (SAMPLE DATA)",
+  "last_updated": "2026-01-01",
+  "SAMPLE_DATA_NOTICE": "Every price in this file is a made-up example. It is not a real price list.",
+  "pricing_rules": {
+    "target_net_profit_per_day": 200.0,
+    "estimate_type": "labor_only",
+    "materials": "Labor. Commodity / rough materials are often in the unit. Finishes by owner unless a line includes them.",
+    "overhead_and_profit": "Included in labor rates and day-rate target; do not add separate O&P lines",
+    "notes": [
+      "Labor. Commodity / rough materials are often in the unit. Finishes by owner unless a line includes them.",
+      "Never stack a package with its constituent line items",
+      "Drywall sf = walls + ceiling + soffit, not floor sf",
+      "Interior paint, water extraction and kitchen / bath / basement finish are all priced on this card.",
+      "Use package prices only when the customer asked for a multi-item package or remodel",
+      "Standalone installs use the install line items, not full packages",
+      "Day rate target is net after overhead",
+      "3-1/4 / 3.25 / 3-14 inch base = 3.25 inch baseboard; qty is wall lf not per door",
+      "New devices and new wafer/puck (recessed) lights use the new-construction lines, not replace",
+      "No finish-basement or living-area package \u2014 price those jobs from the lines"
+    ],
+    "materials_footer": "Materials: Commodity / rough building materials are included (lumber, drywall, trim, fasteners, adhesives, wire, basic plumbing fittings, and similar). Paint, primer, and spackle are billed on the Paint & supplies line. Finish materials by owner: flooring, plumbing fixtures, electrical fixtures, doors, windows, vanity, tub, shower surround, tile, and similar."
+  },
+  "categories": {
+    "painting_finishing": [
+      {
+        "item": "Exterior white trim package (house + garage)",
+        "price_low": 3000.0,
+        "price_high": 4000.0,
+        "unit": "package",
+        "notes": "JOB PACKAGE \u2014 do not invent for generic exterior trim asks. Labor; materials by owner unless noted; Labor only"
+      },
+      {
+        "item": "Strip/stain/polyurethane front entry door + kick plate",
+        "price_low": 400.0,
+        "price_high": 500.0,
+        "unit": "package",
+        "notes": "Labor; finish materials by owner unless noted; Labor only; materials by owner unless noted"
+      },
+      {
+        "item": "Paint room \u2014 2 finish coats",
+        "price_low": 250.0,
+        "price_high": 300.0,
+        "unit": "package",
+        "notes": "Room package. Not a fixed room size."
+      },
+      {
+        "item": "Paint 6 standard door slabs (both sides, 3 coats)",
+        "price_low": 300.0,
+        "price_high": 400.0,
+        "unit": "package",
+        "notes": "Paint shop: Six slabs, both sides."
+      },
+      {
+        "item": "Paint 15-lite door slab (both sides)",
+        "price_low": 150.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": ""
+      },
+      {
+        "item": "Paint 9-lite door slab (both sides)",
+        "price_low": 100.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": ""
+      },
+      {
+        "item": "Fence staining (multiple sections)",
+        "price_low": 400.0,
+        "price_high": 400.0,
+        "unit": "package",
+        "notes": ""
+      },
+      {
+        "item": "Porch + shutters + door + stairs (1 coat)",
+        "price_low": 500.0,
+        "price_high": 600.0,
+        "unit": "package",
+        "notes": "JOB PACKAGE \u2014 do not invent for generic porch/shutter/door paint asks. Labor; materials by owner unless noted; Labor only"
+      },
+      {
+        "item": "Prime new drywall (labor)",
+        "price_low": 9000000,
+        "price_high": 0.57,
+        "unit": "sqft",
+        "notes": "Gen/KBB/FH/Water: Qty = drywall sf (walls + ceiling + soffit), not floor sf | Paint shop: Labor. Qty = drywall sf, not floor sf."
+      },
+      {
+        "item": "Paint interior walls 2 finish coats (labor)",
+        "price_low": 9250000.0,
+        "price_high": 1.58,
+        "unit": "sqft",
+        "notes": "Gen/KBB/FH/Water: Walls only. no blended 'Paint' line. In-between heights use the tier below. The sf does not change; materials follow area only."
+      },
+      {
+        "item": "Paint ceiling 2 coats (labor)",
+        "price_low": 1.0,
+        "price_high": 1.42,
+        "unit": "sqft",
+        "notes": "Gen/KBB/FH/Water: Ceiling only. Paint commodity | Paint shop: Ceiling labor only. In-between heights use the tier below."
+      },
+      {
+        "item": "Paint touch-up (labor)",
+        "price_low": 100.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Touch / patch / jambs."
+      },
+      {
+        "item": "Paint base / casing (labor)",
+        "price_low": 0.67,
+        "price_high": 1.0,
+        "unit": "lin ft",
+        "notes": "Paint base and casing."
+      },
+      {
+        "item": "Paint interior door, regular \u2014 per side (labor)",
+        "price_low": 40.0,
+        "price_high": 40.0,
+        "unit": "each",
+        "notes": "Paint one side of a regular interior door."
+      },
+      {
+        "item": "Paint louver door \u2014 per side (labor)",
+        "price_low": 50.0,
+        "price_high": 50.0,
+        "unit": "each",
+        "notes": "Paint one side of a louver door."
+      },
+      {
+        "item": "Caulk and fill trim (labor)",
+        "price_low": 0.39,
+        "price_high": 0.84,
+        "unit": "lin ft",
+        "notes": "Prep before paint.",
+        "stage": "finish"
+      },
+      {
+        "item": "Paint window sash / trim (labor)",
+        "price_low": 15.0,
+        "price_high": 30.0,
+        "unit": "each",
+        "notes": "FH: Per window.",
+        "stage": "finish"
+      },
+      {
+        "item": "Paint door casing / jamb (labor)",
+        "price_low": 10.0,
+        "price_high": 20.0,
+        "unit": "each",
+        "notes": "Per door opening (casing both sides).",
+        "stage": "finish"
+      }
+    ],
+    "drywall_ceilings": [
+      {
+        "item": "1/2 inch sheetrock + 3 coats spackle + sand + PVA prime",
+        "price_low": 1.59,
+        "price_high": 2.0,
+        "unit": "sqft",
+        "notes": "Paint: Labor hang/finish. Walls + ceiling sf, not floor sf."
+      },
+      {
+        "item": "Moisture-resistant sheetrock + 3 coats spackle + sand + PVA prime",
+        "price_low": 2.0,
+        "price_high": 2.0,
+        "unit": "sqft",
+        "notes": "The standard 1/2 inch sheetrock line is unchanged."
+      },
+      {
+        "item": "Remove sheetrock (demo)",
+        "price_low": 0.87,
+        "price_high": 1.0,
+        "unit": "sqft",
+        "notes": "[FH stage: rough]"
+      },
+      {
+        "item": "Wet-area / green board ceiling replace + finish",
+        "price_low": 250.0,
+        "price_high": 300.0,
+        "unit": "package",
+        "notes": "Typical wet-area footprint (for example about 5\u00d77) is not part of the name. [FH stage: close_in]"
+      },
+      {
+        "item": "Suspended 2x4 ceiling tiles + light lens",
+        "price_low": 5.0,
+        "price_high": 6.0,
+        "unit": "sqft",
+        "notes": "[FH stage: close_in]"
+      },
+      {
+        "item": "Frame and finish soffit (labor)",
+        "price_low": 8.0,
+        "price_high": 10.0,
+        "unit": "lf",
+        "notes": "Gen/KBB: Per lin ft of soffit run; frame + rock + 3-coat. On finished basement/reno, fold into Framing + Sheetrock \u2014 do not add this line | FH: Interior cabinet soffit lf = upper/cabinet run \u2014 never qty 1, never living sf"
+      },
+      {
+        "item": "Small drywall patch, paint-ready \u2014 first hole (labor)",
+        "price_low": 100.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Paint-ready, not painted. Watch TEST Paint Touch (general run): \"a small patch that is already done\" must NOT add this line; TEST Systems Only keeps its note. Golden jobs that must still pass: TEST Brown Kitchen, TEST Demo Four, TEST Finish Kitchen, TEST Paint Touch, TEST Systems Only, TEST Variant Kitchen."
+      },
+      {
+        "item": "Small drywall patch \u2014 each additional hole, same visit (labor)",
+        "price_low": 50.0,
+        "price_high": 75.0,
+        "unit": "each",
+        "notes": "Same visit only. Golden jobs that must still pass: TEST Brown Kitchen, TEST Demo Four, TEST Finish Kitchen, TEST Paint Touch, TEST Systems Only, TEST Variant Kitchen."
+      },
+      {
+        "item": "Cement board at wet walls (labor)",
+        "price_low": 1.0,
+        "price_high": 9500000.0,
+        "unit": "sqft",
+        "stage": "close_in",
+        "notes": "Close-in wet substrate. Waterproofing membrane separate if used"
+      },
+      {
+        "item": "Patch drywall small hole (labor)",
+        "price_low": 25.0,
+        "price_high": 50.0,
+        "unit": "each",
+        "notes": "Standalone patch, not a remodel \u2014 General/KBB now use the Small drywall patch lines at a much higher price (conflict 42); Water still has none.",
+        "stage": "close_in"
+      },
+      {
+        "item": "Skim coat wall / ceiling (labor)",
+        "price_low": 0.89,
+        "price_high": 1.39,
+        "unit": "sq ft",
+        "notes": "Compound included in this rate",
+        "stage": "close_in"
+      }
+    ],
+    "doors_trim_baseboard": [
+      {
+        "item": "Pocket door conversion (24x80 complete)",
+        "price_low": 500.0,
+        "price_high": 600.0,
+        "unit": "package",
+        "notes": "[FH stage: close_in]"
+      },
+      {
+        "item": "Hang interior door slab on existing jamb (labor)",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Slab by owner. Hang only \u2014 not prehung, no casing. Knob included. No knob line and no knob upcharge. Paint stays the per-side lines."
+      },
+      {
+        "item": "4.5 inch vinyl cove baseboard",
+        "price_low": 5.0,
+        "price_high": 6.0,
+        "unit": "lf",
+        "notes": "[FH stage: close_in]"
+      },
+      {
+        "item": "Replace / install entry door (exterior prehung, labor)",
+        "price_low": 150.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": "Door unit by owner (price varies widely). Remove old + set exterior/entry prehung. No storm",
+        "stage": "close_in"
+      },
+      {
+        "item": "Replace / install storm door (labor)",
+        "price_low": 50.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Storm door by owner (price varies). Separate from entry door",
+        "stage": "close_in"
+      }
+    ],
+    "shelving_cabinets": [
+      {
+        "item": "8 ft three-tier pressure-treated or cedar shelf",
+        "price_low": 1000.0,
+        "price_high": 1000.0,
+        "unit": "package",
+        "notes": "[FH stage: close_in]"
+      },
+      {
+        "item": "Two upper 30x30x12 cabinets",
+        "price_low": 300.0,
+        "price_high": 400.0,
+        "unit": "package",
+        "notes": "FH: Punch / partial \u2014 not full kitchen"
+      },
+      {
+        "item": "Two base cabinets + butcher block top",
+        "price_low": 600.0,
+        "price_high": 750.0,
+        "unit": "package",
+        "notes": "FH: Punch / partial \u2014 not full kitchen"
+      },
+      {
+        "item": "Hang wall cabinet (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Gen/KBB: Owner supplies box. Not IKEA assembly | FH: Owner supplies box. Not IKEA assembly"
+      },
+      {
+        "item": "Set base cabinet (labor)",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Gen/KBB: Owner supplies box | FH: Owner supplies box."
+      },
+      {
+        "item": "Set tall / pantry / oven cabinet (labor)",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Gen/KBB: Owner supplies box | FH: Owner supplies box."
+      },
+      {
+        "item": "Kitchen cabinet hang and set \u2014 medium (labor)",
+        "price_low": 1500.0,
+        "price_high": 1500.0,
+        "unit": "package",
+        "notes": "Medium, about 11\u201317 boxes / 16\u201330 lf. Scribe, toe kicks, and end caps are included and not listed. One package only. No Full-home discount."
+      },
+      {
+        "item": "Mount microwave (labor)",
+        "price_low": 80.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Gen/KBB: Over-range or in microwave cabinet. Microwave by owner | FH: Over-range or microwave cabinet. Appliance by owner"
+      },
+      {
+        "item": "Install countertop (labor)",
+        "price_low": 10.0,
+        "price_high": 15.0,
+        "unit": "lin ft",
+        "notes": "Gen/KBB: Laminate toward low, stone/quartz set toward high. Top by owner | FH: General and KBB only; never Full home. Not priced on Full home boards. Laminate low, stone/quartz set high. Top by owner. Qty = counter lf \u2014 never living sf"
+      },
+      {
+        "item": "Sink",
+        "price_low": 80.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Kitchen or bath sink. Fixture by owner. Do not fold disposal into this."
+      },
+      {
+        "item": "Install dishwasher (labor)",
+        "price_low": 80.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Appliance by owner"
+      },
+      {
+        "item": "Install garbage disposal (labor)",
+        "price_low": 60.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": ""
+      },
+      {
+        "item": "Range / cooktop hookup (labor)",
+        "price_low": 60.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Gas toward high. Appliance by owner"
+      },
+      {
+        "item": "In-cabinet wall oven installation (labor)",
+        "price_low": 100.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": "Like-for-like swap: set the oven in the existing cabinet and connect it to the existing gas or power. Appliance by owner. Cabinet changes, new circuits or gas lines, and haul-away not included. Do not also charge Range / cooktop hookup for the same oven"
+      },
+      {
+        "item": "Install range hood (labor)",
+        "price_low": 60.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Gen/KBB: Hood by owner. Skip unless they say hood / vent / microwave-hood | FH: Hood by owner. Only when hood/vent scoped"
+      },
+      {
+        "item": "Remove range hood (labor)",
+        "price_low": 20.0,
+        "price_high": 20.0,
+        "unit": "each",
+        "notes": "Take the range hood down. Not an install."
+      },
+      {
+        "item": "Backsplash tile (labor)",
+        "price_low": 6.0,
+        "price_high": 10.0,
+        "unit": "sq ft",
+        "notes": "Gen/KBB: Ceramic/porcelain wall. Do NOT use floor-tile labor. Tile by owner | FH: Wall splash only \u2014 not floor tile."
+      },
+      {
+        "item": "Kitchen cabinet hang and set \u2014 small (labor)",
+        "price_low": 1000.0,
+        "price_high": 1000.0,
+        "unit": "package",
+        "notes": "About 10 boxes or fewer, or a small/galley kitchen. Scribe, toe kicks, and end caps are included and not listed. One package only"
+      },
+      {
+        "item": "Kitchen cabinet hang and set \u2014 large (labor)",
+        "price_low": 1500.0,
+        "price_high": 1500.0,
+        "unit": "package",
+        "notes": "18+ boxes. Scribe, toe kicks, and end caps are included and not listed. One package only"
+      },
+      {
+        "item": "Kitchen island base (labor)",
+        "price_low": 60.0,
+        "price_high": 60.0,
+        "unit": "lf",
+        "notes": "No lf stated is a HOLD"
+      },
+      {
+        "item": "Kitchen island set \u2014 per island, no length given (labor)",
+        "price_low": 400.0,
+        "price_high": 400.0,
+        "unit": "each",
+        "notes": "Cabinets plus islands use the hang-and-set package instead. A stated length uses Kitchen island base per lf."
+      },
+      {
+        "item": "Wall oven \u2014 new 240V circuit (labor)",
+        "price_low": 200.0,
+        "price_high": 300.0,
+        "unit": "each",
+        "notes": "Add-on to In-cabinet wall oven installation. Full home 10% under (kitchen line)."
+      },
+      {
+        "item": "Wall oven \u2014 gas line run up to ~30 ft (labor)",
+        "price_low": 200.0,
+        "price_high": 300.0,
+        "unit": "each",
+        "notes": "Add-on to In-cabinet wall oven installation. Permits extra (sheet note). Full home 10% under (kitchen line)."
+      },
+      {
+        "item": "Modify oven cabinet opening (labor)",
+        "price_low": 150.0,
+        "price_high": 300.0,
+        "unit": "each",
+        "notes": "Existing cabinet only. Full home 10% under (kitchen line)."
+      },
+      {
+        "item": "Haul away old appliance (labor)",
+        "price_low": 40.0,
+        "price_high": 75.0,
+        "unit": "each",
+        "notes": "Per appliance. Full home 10% under (kitchen line). Watch TEST Brown Kitchen / TEST Variant Kitchen: \"remove and replace ... oven\" with demo on the board must NOT add this line."
+      },
+      {
+        "item": "Cabinet crown and light rail \u2014 small (labor)",
+        "price_low": 600.0,
+        "price_high": 600.0,
+        "unit": "package",
+        "notes": "Carpentry only. Add only when the job names crown, crown molding, light rail, or cabinet trim. Same size tier as hang-and-set. Not baseboard, casing, door trim, or window trim",
+        "stage": "close_in"
+      },
+      {
+        "item": "Cabinet crown and light rail \u2014 medium (labor)",
+        "price_low": 800.0,
+        "price_high": 800.0,
+        "unit": "package",
+        "notes": "Carpentry only. Medium kitchen tier. Add only when the job names crown, crown molding, light rail, or cabinet trim. Not baseboard, casing, door trim, or window trim",
+        "stage": "close_in"
+      },
+      {
+        "item": "Cabinet crown and light rail \u2014 large (labor)",
+        "price_low": 1000.0,
+        "price_high": 1000.0,
+        "unit": "package",
+        "notes": "Carpentry only. Large or island tier. Add only when the job names crown, crown molding, light rail, or cabinet trim. Not baseboard, casing, door trim, or window trim",
+        "stage": "close_in"
+      }
+    ],
+    "plumbing": [
+      {
+        "item": "Replace short copper water line (1/2 or 1 inch)",
+        "price_low": 100.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "[FH stage: rough]"
+      },
+      {
+        "item": "Caulk tub/shower",
+        "price_low": 50.0,
+        "price_high": 60.0,
+        "unit": "package",
+        "notes": "[FH stage: finish]"
+      },
+      {
+        "item": "Install double-sink vanity (labor)",
+        "price_low": 200.0,
+        "price_high": 250.0,
+        "unit": "each",
+        "notes": "Customer supplies vanity"
+      },
+      {
+        "item": "Replace 40-50 gallon water heater",
+        "price_low": 200.0,
+        "price_high": 300.0,
+        "unit": "each",
+        "notes": "FH: Gas WH typical; customer or allowance for unit"
+      },
+      {
+        "item": "Water heater short re-pipe \u2014 up to 5 lf + 1-2 shutoffs (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Over 5 lf is a HOLD"
+      },
+      {
+        "item": "Tub/shower valve rough-in (labor)",
+        "price_low": 100.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": "Rough plumbing, same location, walls open. Valve kit is finish plumbing. Moving the valve adds 'Tub/shower valve relocate (add-on)'. this RAISES Full home, conflict 43). Golden jobs that must still pass: TEST Brown Kitchen, TEST Demo Four, TEST Finish Kitchen, TEST Paint Touch, TEST Systems Only, TEST Variant Kitchen."
+      },
+      {
+        "item": "Tub/shower valve relocate (add-on, labor)",
+        "price_low": 150.0,
+        "price_high": 300.0,
+        "unit": "each",
+        "notes": "Add-on to the same-location rough-in. Full home 10% under (bath line)."
+      },
+      {
+        "item": "Shower pan / receptor install (labor)",
+        "price_low": 150.0,
+        "price_high": 250.0,
+        "unit": "each",
+        "stage": "rough",
+        "notes": "Rough wet work before tile. Pan/receptor by owner unless line includes"
+      },
+      {
+        "item": "Major supply rework / re-pipe house",
+        "price_low": 2.0,
+        "price_high": 3.0,
+        "unit": "living_sf",
+        "notes": "Qty = living sf. Finish fixtures by owner unless noted. Do not stack with every faucet/toilet install for the same re-pipe",
+        "stage": "rough"
+      },
+      {
+        "item": "Main drain / stack replace (labor)",
+        "price_low": 1000.0,
+        "price_high": 2000.0,
+        "unit": "package",
+        "notes": "Optional \u2014 only if stack/drains bad. PVC stack typical. Plaster access pushes high end. Typical 2-story row.",
+        "stage": "rough"
+      },
+      {
+        "item": "Finish plumbing \u2014 fixtures, faucets, stops, toilets, valve kits (labor)",
+        "price_low": 0.49,
+        "price_high": 1.0,
+        "unit": "living_sf",
+        "stage": "finish",
+        "notes": "After Close-in. Whole house only when the job says finish plumbing or plumbing fixtures throughout. A single named fixture, such as a kitchen sink, is its own line. Do not stack with the bath plumbing package on the same fixtures"
+      },
+      {
+        "item": "Toilet supply and drain rough-in (labor)",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Per toilet. Toilet set is finish and not billed on a rough-in. [FH stage: rough]"
+      },
+      {
+        "item": "Vanity supply and drain rough-in (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Per vanity or sink (a named sink uses this line; vanity + sink in one spot bills once). Vanity install and faucet are finish. [FH stage: rough]"
+      },
+      {
+        "item": "Shower drain rough-in (labor)",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Per shower or tub drain. Adds to Tub/shower valve rough-in. [FH stage: rough]"
+      }
+    ],
+    "electrical": [
+      {
+        "item": "Exhaust fan + light combo (replace + relocate)",
+        "price_low": 200.0,
+        "price_high": 250.0,
+        "unit": "each",
+        "notes": "[FH stage: finish]"
+      },
+      {
+        "item": "Install new bathroom exhaust fan, vented to exterior (new location)",
+        "price_low": 200.0,
+        "price_high": 250.0,
+        "unit": "each",
+        "notes": "Includes mid-grade 80\u2013110 CFM fan, duct, roof/wall cap, switch from existing circuit. [FH stage: finish]"
+      },
+      {
+        "item": "Replace bathroom exhaust fan (existing location, reuse duct & wiring)",
+        "price_low": 80.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "FH 10% under Gen. Includes mid-grade fan + housing swap; reuses duct and wiring. [FH stage: finish]"
+      },
+      {
+        "item": "Replace bath fan grille (labor)",
+        "price_low": 20.0,
+        "price_high": 20.0,
+        "unit": "each",
+        "notes": "Grille / cover swap on an existing bath fan; the grille is in Shop (default Broan-NuTone FG701, universal Broan / NuTone fit). Qty = named count, else 1. Not a fan replace or new fan; a job that names the fan uses the fan lines. [FH stage: finish]"
+      },
+      {
+        "item": "Wet-area electrical package (labor)",
+        "price_low": 300.0,
+        "price_high": 400.0,
+        "unit": "package",
+        "notes": "[FH stage: finish] Was \"Bathroom electrical\u2026\"; wet-area wording for invent."
+      },
+      {
+        "item": "Replace ceiling fan",
+        "price_low": 80.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "A fan in a new spot uses 'Install ceiling fan \u2014 new location'."
+      },
+      {
+        "item": "Install recessed wafer / puck light new construction (labor)",
+        "price_low": 50.0,
+        "price_high": 75.0,
+        "unit": "each",
+        "notes": "Gen/KBB: New box/circuit share. Fixture by owner. New construction, not a swap | FH: New box/circuit share. Fixture by owner. New construction, not a swap. Skip when Whole-house rewire living_sf line covers the same scope"
+      },
+      {
+        "item": "Add new receptacle (labor)",
+        "price_low": 50.0,
+        "price_high": 75.0,
+        "unit": "each",
+        "notes": "Gen/KBB: New construction. Not a swap | FH: New construction. Not a swap. Skip when Whole-house rewire living_sf line covers the same scope"
+      },
+      {
+        "item": "Add new switch (labor)",
+        "price_low": 50.0,
+        "price_high": 75.0,
+        "unit": "each",
+        "notes": "Gen/KBB: New construction. Not a swap | FH: New construction. Not a swap. Skip when Whole-house rewire living_sf line covers the same scope"
+      },
+      {
+        "item": "Install ceiling light fixture (labor)",
+        "price_low": 60.0,
+        "price_high": 60.0,
+        "unit": "each",
+        "notes": "Qty = named count. Only when no Finish electric package covers fixtures. Not vanity light bar, bathroom light, recessed wafer/puck, or ceiling fan."
+      },
+      {
+        "item": "Install door knob/lever on existing door (labor)",
+        "price_low": 30.0,
+        "price_high": 30.0,
+        "unit": "each",
+        "notes": "Existing door, existing bore, hardware by owner; passage or privacy same line. Qty = named count. Only when no prehung install or slab hang line (those include the knob). Not boring a new slab, mortising, or door trimming."
+      },
+      {
+        "item": "Replace cover plate \u2014 standard (labor)",
+        "price_low": 8.0,
+        "price_high": 8.0,
+        "unit": "each",
+        "notes": "Qty = named count. Not a receptacle, GFCI, or switch install."
+      },
+      {
+        "item": "Replace cover plate \u2014 double / atypical (labor)",
+        "price_low": 10.0,
+        "price_high": 10.0,
+        "unit": "each",
+        "notes": "Qty = named count. Not a receptacle, GFCI, or switch install."
+      },
+      {
+        "item": "GFCI",
+        "price_low": 60.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Kitchen/splash/appliance 120V. Couple outlets = 2 of these"
+      },
+      {
+        "item": "Install ceiling fan \u2014 new location (labor)",
+        "price_low": 200.0,
+        "price_high": 300.0,
+        "unit": "each",
+        "notes": "Labor only; fan by owner. New box + switch fed from an existing circuit. Full home same price (not a kitchen/bath line). Watch TEST Brown Kitchen: \"remove and replace ceiling fan\" must stay Replace ceiling fan."
+      },
+      {
+        "item": "New home-run circuit from panel \u2014 ceiling fan add-on (labor)",
+        "price_low": 100.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": "Add-on only. Full home same price."
+      },
+      {
+        "item": "Whole-house rewire (labor + commodity allowance)",
+        "price_low": 4.0,
+        "price_high": 6.0,
+        "unit": "living_sf",
+        "notes": "Qty = living sf. Panel may be a separate each, or note panel extra if not included. Do not stack with per-device new-construction lines",
+        "stage": "rough"
+      },
+      {
+        "item": "Service / panel upgrade to 200A",
+        "price_low": 750.0,
+        "price_high": 1000.0,
+        "unit": "each",
+        "notes": "Use when panel is separate from rewire living_sf line. Skip if rewire living_sf line already includes panel",
+        "stage": "rough"
+      },
+      {
+        "item": "Finish electric \u2014 devices, covers, light fixtures (labor + commodity allowance)",
+        "price_low": 0.92,
+        "price_high": 1.63,
+        "unit": "living_sf",
+        "stage": "finish",
+        "notes": "After paint. Whole house only when the job says finish electric or electrical fixtures throughout. Do not stack with whole-house rewire on the same devices. A single named fixture is its own line. Smoke/CO as required"
+      },
+      {
+        "item": "Bath fan rough wiring (labor)",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Per bath fan, rough wiring only. Never the new vented fan or replacement fan lines on a rough-in. [FH stage: rough]"
+      },
+      {
+        "item": "New 20A breaker + circuit, wire run included (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "New 20A breaker in an existing panel plus one new circuit and its wire run. Qty = named circuits. Permits out unless the scope names them. Skip under Whole-house rewire. Not the ceiling-fan home-run add-on or a 240V appliance circuit.",
+        "stage": "rough"
+      },
+      {
+        "item": "Replace 20A breaker only (labor)",
+        "price_low": 60.0,
+        "price_high": 60.0,
+        "unit": "each",
+        "notes": "Swap an existing 20A breaker; no new wire. Qty = named breakers.",
+        "stage": "rough"
+      },
+      {
+        "item": "3-way switch (labor)",
+        "price_low": 60.0,
+        "price_high": 60.0,
+        "unit": "each",
+        "notes": "Qty = named 3-way switches. A dimmer at a location replaces that location's switch only, never both. Rewiring or traveler fixes are a change. Skip under Whole-house rewire.",
+        "stage": "finish"
+      },
+      {
+        "item": "3-way dimmer (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Qty = named 3-way dimmers. Skip under Whole-house rewire.",
+        "stage": "finish"
+      }
+    ],
+    "water_damage_mitigation": [
+      {
+        "item": "Emergency service call",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Service call labor"
+      },
+      {
+        "item": "Content manipulation",
+        "price_low": 15.0,
+        "price_high": 20.0,
+        "unit": "man_hour",
+        "notes": "Gen/Water: Man-hour labor | FH: T&M add-on only. Extra hours beyond a sized package \u2014 do not stack full package + 80 hr"
+      },
+      {
+        "item": "Carpet water extraction",
+        "price_low": 0.37,
+        "price_high": 0.47,
+        "unit": "sqft",
+        "notes": "Service labor"
+      },
+      {
+        "item": "Carpet steam clean",
+        "price_low": 0.21,
+        "price_high": 0.27,
+        "unit": "sqft",
+        "notes": "Service labor"
+      },
+      {
+        "item": "Air mover (equipment)",
+        "price_low": 15.0,
+        "price_high": 20.0,
+        "unit": "day",
+        "notes": "Equipment / job cost \u2014 not pure install labor"
+      },
+      {
+        "item": "Dehumidifier (equipment)",
+        "price_low": 15.0,
+        "price_high": 20.0,
+        "unit": "day",
+        "notes": "Equipment / job cost \u2014 not pure install labor"
+      }
+    ],
+    "larger_packages": [
+      {
+        "item": "Exterior trim + gate + shelving package",
+        "price_low": 4000.0,
+        "price_high": 5000.0,
+        "unit": "package",
+        "notes": "JOB PACKAGE \u2014 do not invent for generic trim/gate/shelf asks. [FH stage: multi]"
+      }
+    ],
+    "punch_list": [
+      {
+        "item": "Install gun safe (labor)",
+        "price_low": 40.0,
+        "price_high": 50.0,
+        "unit": "each",
+        "notes": "[FH stage: finish]"
+      },
+      {
+        "item": "Clear downspouts / drains (labor)",
+        "price_low": 60.0,
+        "price_high": 80.0,
+        "unit": "package",
+        "notes": "[FH stage: finish]"
+      },
+      {
+        "item": "Install grab bars (labor)",
+        "price_low": 40.0,
+        "price_high": 40.0,
+        "unit": "package",
+        "notes": "Customer supplies bars unless noted"
+      },
+      {
+        "item": "Install shower door (labor)",
+        "price_low": 100.0,
+        "price_high": 150.0,
+        "unit": "package",
+        "notes": "Door/enclosure by owner unless noted. Framed, sliding, or pivot hang. Frameless multi-panel is a change."
+      },
+      {
+        "item": "Install towel bar (labor)",
+        "price_low": 25.0,
+        "price_high": 40.0,
+        "unit": "each",
+        "notes": "Bar by owner unless noted. Hang to blocking/studs. Uncounted towel bars \u2192 qty 1."
+      },
+      {
+        "item": "Install medicine cabinet (labor)",
+        "price_low": 50.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Surface-mount hang. Cabinet by owner unless noted. not the default."
+      },
+      {
+        "item": "Install vanity light bar (labor)",
+        "price_low": 40.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Fixture by owner unless noted. Same-box hang/swap. Relocate / new box / new circuit is a change. Not Mirror/light combo; not Replace bathroom light."
+      },
+      {
+        "item": "Medicine cabinet hinge (labor)",
+        "price_low": 10.0,
+        "price_high": 15.0,
+        "unit": "each",
+        "notes": "[FH stage: finish]"
+      },
+      {
+        "item": "Replace bathroom light (labor)",
+        "price_low": 25.0,
+        "price_high": 30.0,
+        "unit": "each",
+        "notes": "[FH stage: finish]"
+      },
+      {
+        "item": "Install single vanity (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Customer supplies vanity"
+      },
+      {
+        "item": "Install sink faucet (labor)",
+        "price_low": 60.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Kitchen or bath sink faucet install. Fixture by owner."
+      },
+      {
+        "item": "Replace sink faucet (labor)",
+        "price_low": 80.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Swap an existing kitchen or bathroom sink faucet"
+      },
+      {
+        "item": "Install tub/shower faucet (labor)",
+        "price_low": 80.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Fires only when a faucet is named (install/replace). Valve rough-in alone does not add this line."
+      },
+      {
+        "item": "Replace tub/shower faucet (labor)",
+        "price_low": 150.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": "Swap an existing tub/shower faucet/valve in a finished wall"
+      },
+      {
+        "item": "Faucet (material)",
+        "price_low": 40.0,
+        "price_high": 40.0,
+        "unit": "each",
+        "notes": "Faucet we supply. No SKU. Labor stays on the faucet labor lines."
+      },
+      {
+        "item": "Install tub \u2014 set only (labor)",
+        "price_low": 250.0,
+        "price_high": 400.0,
+        "unit": "each",
+        "notes": "Set an owner-supplied standard alcove tub: connect drain/overflow, level/shim, tie into the existing valve. Surround, wall tile, and valve trim not included. Pairs with Bath demo \u2014 cast iron tub / fiberglass tub when the old tub comes out."
+      },
+      {
+        "item": "Install tub and surround kit (labor)",
+        "price_low": 400.0,
+        "price_high": 750.0,
+        "unit": "each",
+        "notes": "Set an owner-supplied standard alcove tub (drain/overflow, level/shim, tie into existing valve) plus an owner-supplied 3- or 5-piece acrylic/fiberglass surround kit. Not tiled walls. Valve trim and demo not included (use Bath demo lines). Do not stack with Install tub \u2014 set only or Install glue-up shower/tub surround kit."
+      },
+      {
+        "item": "Remove old (labor)",
+        "price_low": 60.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Take-apart only. Not dump, not demolition. Use with trash removal on small jobs."
+      }
+    ],
+    "decks_exteriors": [
+      {
+        "item": "Build wood deck, 2x6 pressure-treated decking, elevated with stairs (labor)",
+        "price_low": 10.0,
+        "price_high": 15.0,
+        "unit": "sq ft",
+        "notes": "Commodity lumber/fasteners in this labor rate. Do not use a remodel package. Guard/PVC rails are a separate lin-ft line. Finish rail kits by owner"
+      },
+      {
+        "item": "Install PVC / composite / plastic deck rails (labor)",
+        "price_low": 7.45,
+        "price_high": 10.0,
+        "unit": "lin ft",
+        "notes": "Customer supplies PVC/composite/plastic rail kit. Elevated deck install. Do not roll this into the wood-deck sq ft price"
+      }
+    ],
+    "Flooring": [
+      {
+        "item": "Epoxy finish concrete",
+        "price_low": 3.0,
+        "price_high": 4.0,
+        "unit": "sq ft",
+        "notes": "Include material"
+      },
+      {
+        "item": "Install LVP / LVT flooring (labor)",
+        "price_low": 1.37,
+        "price_high": 2.0,
+        "unit": "sq ft",
+        "notes": "Flooring by owner; underlayment if needed commodity. Standalone labor \u2014 do not hide inside Trim"
+      },
+      {
+        "item": "Remove LVP / LVT flooring (labor)",
+        "price_low": 1.0,
+        "price_high": 1.0,
+        "unit": "sq ft",
+        "notes": "Qty = stated removal sf, else the sized room(s), else HOLD asking for sf. Not on a replace / install-new LVP job (that is the install line only). No SKU."
+      },
+      {
+        "item": "Install laminate flooring (labor)",
+        "price_low": 1.0,
+        "price_high": 2.0,
+        "unit": "sq ft",
+        "notes": "Flooring by owner"
+      },
+      {
+        "item": "Install hardwood flooring (labor)",
+        "price_low": 2.0,
+        "price_high": 3.0,
+        "unit": "sq ft",
+        "notes": "Flooring by owner; unfinished vs prefinish in notes"
+      },
+      {
+        "item": "Install ceramic / porcelain floor tile (labor)",
+        "price_low": 3.0,
+        "price_high": 6.0,
+        "unit": "sq ft",
+        "notes": "Tile by owner unless included. Thinset/grout commodity. Replaces old Floor tile install line"
+      },
+      {
+        "item": "Install vinyl sheet flooring (labor)",
+        "price_low": 1.0,
+        "price_high": 1.35,
+        "unit": "sq ft",
+        "notes": "Material by owner"
+      },
+      {
+        "item": "Install carpet (labor)",
+        "price_low": 0.31,
+        "price_high": 1.0,
+        "unit": "sq ft",
+        "notes": "Carpet by owner"
+      },
+      {
+        "item": "Install stair tread / riser (labor)",
+        "price_low": 15.0,
+        "price_high": 25.0,
+        "unit": "each",
+        "notes": "Tread/riser by owner"
+      },
+      {
+        "item": "Install transition / reducer (labor)",
+        "price_low": 10.0,
+        "price_high": 20.0,
+        "unit": "each",
+        "notes": "Strip by owner"
+      },
+      {
+        "item": "Install quarter-round / shoe (labor)",
+        "price_low": 0.29,
+        "price_high": 1.0,
+        "unit": "lin ft",
+        "notes": "With flooring jobs. Shoe by owner. Trim card may still list shoe"
+      },
+      {
+        "item": "Prep / level floor (labor)",
+        "price_low": 0.94,
+        "price_high": 1.34,
+        "unit": "sq ft",
+        "notes": "Patch/level/underlayment ahead of tile or LVP. Merges old Tile floor prep / underlayment"
+      },
+      {
+        "item": "Install subfloor (labor)",
+        "price_low": 3.0,
+        "price_high": 4.0,
+        "unit": "sq ft",
+        "notes": "Plywood/OSB subfloor install or replace. Material by owner unless noted. Not Prep/level alone; not finish flooring (LVP/tile)."
+      },
+      {
+        "item": "Wet-area waterproofing membrane (labor)",
+        "price_low": 1.67,
+        "price_high": 3.0,
+        "unit": "sq ft",
+        "notes": "Liquid or sheet membrane over pan/mud bed. Before tile"
+      },
+      {
+        "item": "Shower / tub surround tile (labor)",
+        "price_low": 5.0,
+        "price_high": 8.0,
+        "unit": "sq ft",
+        "notes": "Over cement board + membrane. Tile by owner unless included"
+      },
+      {
+        "item": "Tile walls (labor)",
+        "price_low": 5.0,
+        "price_high": 8.0,
+        "unit": "sq ft",
+        "notes": "General wall-tile labor (rooms, shower area, etc.). Over cement board + membrane when wet. Tile by owner unless included."
+      },
+      {
+        "item": "Install glue-up shower/tub surround kit (labor)",
+        "price_low": 150.0,
+        "price_high": 300.0,
+        "unit": "each",
+        "notes": "Glue-up (3- or 5-piece acrylic/fiberglass, owner-supplied) over an existing tub or shower base. Not tiled walls; tile tear-out and wall repair are separate."
+      }
+    ],
+    "framing": [
+      {
+        "item": "Frame basement wall (labor)",
+        "price_low": 2.0,
+        "price_high": 3.0,
+        "unit": "sqft",
+        "notes": "Against masonry; lumber by owner."
+      },
+      {
+        "item": "Frame interior partition (labor)",
+        "price_low": 2.0,
+        "price_high": 3.0,
+        "unit": "sqft",
+        "notes": "Gen/KBB: Stud wall; lumber by owner | FH: New wall SF only (L\u00d7H). Never qty 1, never living sf"
+      },
+      {
+        "item": "Install batt insulation (labor)",
+        "price_low": 0.97,
+        "price_high": 1.0,
+        "unit": "sqft",
+        "notes": "Batt by owner"
+      },
+      {
+        "item": "Install PT sill plate + gasket (labor)",
+        "price_low": 3.0,
+        "price_high": 4.0,
+        "unit": "lf",
+        "notes": "Slab contact"
+      },
+      {
+        "item": "Sister floor joist (labor)",
+        "unit": "each",
+        "price_low": 60.0,
+        "price_high": 100.0,
+        "notes": "Per joist sistered. Hardware commodity",
+        "stage": "rough"
+      },
+      {
+        "item": "Install LVL / beam (labor)",
+        "unit": "each",
+        "price_low": 150.0,
+        "price_high": 300.0,
+        "notes": "Beam by owner / supply house. Temp shoring separate if needed",
+        "stage": "rough"
+      },
+      {
+        "item": "Rebuild interior stair (labor)",
+        "unit": "flight",
+        "price_low": 750.0,
+        "price_high": 1500.0,
+        "notes": "One flight rebuild. Treads-only stays Flooring stair tread line",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install handrail / newel (labor)",
+        "unit": "lin ft",
+        "price_low": 9750000.0,
+        "price_high": 15.0,
+        "notes": "Rail/newel by owner",
+        "stage": "finish"
+      },
+      {
+        "item": "Blown attic insulation (labor)",
+        "unit": "sq ft",
+        "price_low": 0.99,
+        "price_high": 1.33,
+        "notes": "Labor blow. Material by owner or commodity note",
+        "stage": "close_in"
+      },
+      {
+        "item": "Closed-cell spray foam (labor)",
+        "unit": "sq ft",
+        "price_low": 1.69,
+        "price_high": 3.0,
+        "notes": "foam by specialty or owner. R-value in notes",
+        "stage": "close_in"
+      },
+      {
+        "item": "Air seal / weatherize package (labor)",
+        "unit": "package",
+        "price_low": 150.0,
+        "price_high": 300.0,
+        "notes": "Penetrations, top plates, can lights as scoped \u2014 not full Energy Star cert",
+        "stage": "close_in"
+      },
+      {
+        "item": "Solid blocking (labor)",
+        "price_low": 60.0,
+        "price_high": 80.0,
+        "unit": "package",
+        "notes": "Wood blocking between studs for grab bars, shower door, or called-out studs. Open-wall remodel package. Retrofit cut-in after tile is a change. Lumber by owner unless noted."
+      },
+      {
+        "item": "Furring strips on walls, wood studs (labor)",
+        "price_low": 1.32,
+        "price_high": 1.7,
+        "unit": "sqft",
+        "notes": "Qty = stated sf. Strips and fasteners commodity.",
+        "stage": "rough"
+      },
+      {
+        "item": "Furring strips on brick / masonry (labor)",
+        "price_low": 2.0,
+        "price_high": 2.0,
+        "unit": "sqft",
+        "notes": "Qty = stated sf.",
+        "stage": "rough"
+      },
+      {
+        "item": "Furring strips on ceiling / joists (labor)",
+        "price_low": 2.0,
+        "price_high": 2.0,
+        "unit": "sqft",
+        "notes": "Qty = stated sf.",
+        "stage": "rough"
+      }
+    ],
+    "roofing": [
+      {
+        "item": "Roof silver / aluminum coat (flat or low-slope)",
+        "price_low": 1.02,
+        "price_high": 1.31,
+        "unit": "living_sf",
+        "notes": "Clean + minor seam/flash touch-up + 1\u20132 coats aluminum/silver emulsion. Not tear-off. Sound deck only. Qty = same roof formula as tear-off (living_sf \u00f7 stories, or explicit roof sf). Never stack with Roof tear-off + replace"
+      },
+      {
+        "item": "Roof tear-off + replace \u2014 flat roof (labor)",
+        "price_low": 2.0,
+        "price_high": 4.0,
+        "unit": "living_sf",
+        "notes": "Qty = living sf proxy unless stated roof sf. Decking/flashing extras via contingency.",
+        "stage": "rough"
+      },
+      {
+        "item": "Roof tear-off + replace \u2014 shingles (labor)",
+        "price_low": 2.42,
+        "price_high": 4.0,
+        "unit": "living_sf",
+        "notes": "Full tear-off + install (asphalt / architectural). Same unit as flat. Qty = living sf proxy unless stated roof sf. Office catalog.",
+        "stage": "rough"
+      }
+    ],
+    "cardfix_locked": [
+      {
+        "item": "Bath demo \u2014 toilet (labor)",
+        "price_low": 25.0,
+        "price_high": 25.0,
+        "unit": "each",
+        "notes": "Includes one pickup haul. Never a dumpster."
+      },
+      {
+        "item": "Bath demo \u2014 vanity and top (labor)",
+        "price_low": 50.0,
+        "price_high": 50.0,
+        "unit": "each",
+        "notes": "Includes one pickup haul. Never a dumpster."
+      },
+      {
+        "item": "Bath demo \u2014 fiberglass tub/shower (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Includes one pickup haul. Never a dumpster."
+      },
+      {
+        "item": "Bath demo \u2014 cast iron tub (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Includes one pickup haul. Never a dumpster."
+      },
+      {
+        "item": "Wet bed / mud bed removal (labor)",
+        "price_low": 250.0,
+        "price_high": 300.0,
+        "unit": "each",
+        "notes": "Remove wet bed / mud bed. Stacks with Bath demo \u2014 gut to studs when both apply. Includes one pickup haul. Never a dumpster."
+      },
+      {
+        "item": "Bath demo \u2014 gut to studs (labor)",
+        "price_low": 250.0,
+        "price_high": 250.0,
+        "unit": "package",
+        "notes": "Includes one pickup haul. Never a dumpster. Does not also bill flooring removal."
+      },
+      {
+        "item": "Kitchen demo \u2014 sink and countertop (labor)",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "package",
+        "notes": "Removes the sink and/or counter, not the cabinets. Includes one pickup haul. Never stack with another kitchen demo flat or with Haul and dump."
+      },
+      {
+        "item": "Kitchen demo \u2014 cabinets only (labor)",
+        "price_low": 200.0,
+        "price_high": 200.0,
+        "unit": "package",
+        "notes": "Includes one pickup haul. Never a dumpster."
+      },
+      {
+        "item": "Kitchen demo \u2014 cabinets, counters, and floor (labor)",
+        "price_low": 300.0,
+        "price_high": 300.0,
+        "unit": "package",
+        "notes": "Includes one pickup haul. Never a dumpster."
+      },
+      {
+        "item": "Kitchen demo \u2014 gut to studs (labor)",
+        "price_low": 500.0,
+        "price_high": 500.0,
+        "unit": "package",
+        "notes": "Includes one pickup haul. Never a dumpster. Does not also bill flooring removal."
+      },
+      {
+        "item": "Tile removal \u2014 floor (labor)",
+        "price_low": 1.71,
+        "price_high": 1.3,
+        "unit": "sq ft",
+        "notes": "Outside a gut. Floor tile tear-out."
+      },
+      {
+        "item": "Tile removal \u2014 wall (labor)",
+        "price_low": 2.0,
+        "price_high": 2.0,
+        "unit": "sq ft",
+        "notes": "Outside a gut. Wall tile tear-out."
+      },
+      {
+        "item": "Pre-hung interior door install (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Labor only. Knob included. No knob line and no knob upcharge. Paint stays the per-side lines."
+      },
+      {
+        "item": "Install baseboard (labor)",
+        "price_low": 2.59,
+        "price_high": 2.42,
+        "unit": "lf",
+        "notes": "Install only."
+      },
+      {
+        "item": "Clamshell trim installed (labor)",
+        "price_low": 3.0,
+        "price_high": 3.0,
+        "unit": "lf",
+        "notes": ""
+      },
+      {
+        "item": "Install casing (labor)",
+        "price_low": 2.0,
+        "price_high": 2.0,
+        "unit": "lf",
+        "notes": "Install only."
+      },
+      {
+        "item": "Toilet set (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Set the toilet. Vanity and faucet stay their own lines."
+      },
+      {
+        "item": "Toilet remove and reset (labor) \u2014 on site",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Pull and reset the existing toilet as part of a larger job (any other labor line on the estimate). Never with Bath demo \u2014 toilet or Toilet set on the same toilet."
+      },
+      {
+        "item": "Toilet remove and reset (labor) \u2014 standalone",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Pull and reset the existing toilet when it is the only labor on the estimate. Never with Bath demo \u2014 toilet or Toilet set on the same toilet."
+      },
+      {
+        "item": "Toilet flange repair (labor) \u2014 add-on",
+        "price_low": 40.0,
+        "price_high": 40.0,
+        "unit": "each",
+        "notes": "Repair the toilet flange (DANCO HydroSeat ring) on top of the toilet reset or Toilet set line. Never with the flange replacement add-on on the same toilet. Slab, cast iron and subfloor work are not in it."
+      },
+      {
+        "item": "Toilet flange replacement (labor) \u2014 add-on",
+        "price_low": 50.0,
+        "price_high": 50.0,
+        "unit": "each",
+        "notes": "Replace the toilet flange (3x4 PVC hub flange) on top of the toilet reset or Toilet set line. Never with the flange repair add-on on the same toilet. Slab, cast iron and subfloor work are not in it."
+      },
+      {
+        "item": "Cabinet painting \u2014 brush and roll, per door, both sides (labor)",
+        "price_low": 40.0,
+        "price_high": 40.0,
+        "unit": "each",
+        "notes": "Brush-and-roll is the default finish. Prep included. Qty = stated doors; no count is a HOLD. Never adds the hang-and-set package."
+      },
+      {
+        "item": "Cabinet painting \u2014 brush and roll, per drawer front (labor)",
+        "price_low": 30.0,
+        "price_high": 30.0,
+        "unit": "each",
+        "notes": "Prep included."
+      },
+      {
+        "item": "Cabinet painting \u2014 spray, per door, both sides (labor)",
+        "price_low": 60.0,
+        "price_high": 60.0,
+        "unit": "each",
+        "notes": "Only when the job says spray. Prep included. Qty = stated doors; no count is a HOLD."
+      },
+      {
+        "item": "Cabinet painting \u2014 spray, per drawer front (labor)",
+        "price_low": 50.0,
+        "price_high": 50.0,
+        "unit": "each",
+        "notes": "Only when the job says spray. Prep included."
+      },
+      {
+        "item": "Cabinet painting \u2014 brush and roll, per tall pantry door 60 in. or taller (labor)",
+        "price_low": 60.0,
+        "price_high": 60.0,
+        "unit": "each",
+        "notes": "A tall pantry / utility door 60 in. Prep included. Counts toward the cabinet-painting minimum. Qty = stated count; named with no count is a HOLD."
+      },
+      {
+        "item": "Cabinet painting \u2014 brush and roll, per exposed end / side panel (labor)",
+        "price_low": 40.0,
+        "price_high": 40.0,
+        "unit": "each",
+        "notes": "Prep included. Counts toward the cabinet-painting minimum. Qty = stated count; named with no count is a HOLD."
+      },
+      {
+        "item": "Cabinet painting \u2014 spray, per tall pantry door 60 in. or taller (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Only when the job says spray. Prep included. Counts toward the cabinet-painting minimum. Qty = stated count; named with no count is a HOLD."
+      },
+      {
+        "item": "Cabinet painting \u2014 spray, per exposed end / side panel (labor)",
+        "price_low": 60.0,
+        "price_high": 60.0,
+        "unit": "each",
+        "notes": "Only when the job says spray. Prep included. Counts toward the cabinet-painting minimum. Qty = stated count; named with no count is a HOLD."
+      },
+      {
+        "item": "Cabinet painting \u2014 dark-to-light / third coat, per piece (labor)",
+        "price_low": 8.0,
+        "price_high": 8.0,
+        "unit": "each",
+        "notes": "Priced only when the job says it."
+      },
+      {
+        "item": "Cabinet painting \u2014 two-tone / island accent (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Priced only when the job says it."
+      },
+      {
+        "item": "Cabinet painting \u2014 off-site booth spray, per door, drawer front or end (labor)",
+        "price_low": 75.0,
+        "price_high": 75.0,
+        "unit": "each",
+        "notes": "Off-site / shop-booth spray: its own tier that replaces the on-site spray rate, never stacked on it."
+      },
+      {
+        "item": "Cabinet painting \u2014 off-site booth spray, per tall pantry door 60 in. or taller (labor)",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Off-site / shop-booth spray tier."
+      },
+      {
+        "item": "Cabinet heavy repair \u2014 door (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Heavy door repair (cracked, warped, a large patch; not a minor ding). Minor dings and filler are in the base paint price."
+      },
+      {
+        "item": "Cabinet heavy repair \u2014 drawer (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Heavy drawer repair (broken front, slides, a large patch)."
+      },
+      {
+        "item": "Cabinet heavy repair \u2014 structural or water-damaged box / frame (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Structural or water-damaged box or face frame."
+      },
+      {
+        "item": "Cabinet painting \u2014 oak / open-grain fill, per door or end (labor)",
+        "price_low": 15.0,
+        "price_high": 15.0,
+        "unit": "each",
+        "notes": "Filled, smooth finish on oak or another open-grain wood. Face frames included."
+      },
+      {
+        "item": "Cabinet painting \u2014 oak / open-grain fill, per drawer front (labor)",
+        "price_low": 7.44,
+        "price_high": 7.57,
+        "unit": "each",
+        "notes": "Filled, smooth finish on oak or another open-grain wood."
+      },
+      {
+        "item": "Cabinet painting \u2014 strip failed finish, per door or end (labor)",
+        "price_low": 15.0,
+        "price_high": 15.0,
+        "unit": "each",
+        "notes": "Peeling finish or a coating that will not bond after a normal degloss."
+      },
+      {
+        "item": "Cabinet painting \u2014 strip failed finish, per drawer front (labor)",
+        "price_low": 10.0,
+        "price_high": 10.0,
+        "unit": "each",
+        "notes": "Peeling finish or a coating that will not bond after a normal degloss."
+      },
+      {
+        "item": "Cabinet painting \u2014 laminate / thermofoil extra prep, per piece (labor)",
+        "price_low": 4.0,
+        "price_high": 4.0,
+        "unit": "each",
+        "notes": "Never for peeling or heat-lifted film (strip rate or replace)."
+      },
+      {
+        "item": "Cabinet painting \u2014 crown, light rail and separate trim (labor)",
+        "price_low": 3.0,
+        "price_high": 3.0,
+        "unit": "lf",
+        "notes": "Cabinet crown, light rail or other separate cabinet trim painted in the cabinet system."
+      },
+      {
+        "item": "Cabinet painting \u2014 glaze, per piece (labor)",
+        "price_low": 15.0,
+        "price_high": 15.0,
+        "unit": "each",
+        "notes": ""
+      },
+      {
+        "item": "Cabinet painting \u2014 interiors, per standard box (labor)",
+        "price_low": 30.0,
+        "price_high": 30.0,
+        "unit": "each",
+        "notes": "Never with the 25% all-interiors line on the same job."
+      },
+      {
+        "item": "Cabinet painting \u2014 interiors, per corner / lazy-Sample / sink / extra-wide box (labor)",
+        "price_low": 40.0,
+        "price_high": 40.0,
+        "unit": "each",
+        "notes": ""
+      },
+      {
+        "item": "Cabinet hardware install \u2014 existing holes (labor)",
+        "price_low": 5.0,
+        "price_high": 5.0,
+        "unit": "each",
+        "notes": "Per piece (pull, knob, handle, hinge), reusing the existing holes; also used when the hole situation is not stated. Prep included. The same hardware back in the same holes on a paint job is in the paint price."
+      },
+      {
+        "item": "Cabinet hardware install \u2014 new holes (labor)",
+        "price_low": 6.0,
+        "price_high": 6.0,
+        "unit": "each",
+        "notes": "Per piece, new holes drilled. Prep included. The same hardware back in the same holes on a paint job is in the paint price."
+      },
+      {
+        "item": "Cabinet hardware install \u2014 fill old holes (labor)",
+        "price_low": 8.0,
+        "price_high": 8.0,
+        "unit": "each",
+        "notes": "Prep included. The same hardware back in the same holes on a paint job is in the paint price."
+      },
+      {
+        "item": "Haul and dump",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "allowance",
+        "notes": "One pickup-truck load. A second load is a change, not an automatic add. Use only for haul, trash, or dump loads with no kitchen or bath demo flat and no dumpster."
+      },
+      {
+        "item": "Service call \u2014 first hour (labor)",
+        "price_low": 60.0,
+        "price_high": 60.0,
+        "unit": "each",
+        "notes": "Not the emergency service call."
+      },
+      {
+        "item": "Service call \u2014 each hour after (labor)",
+        "price_low": 30.0,
+        "price_high": 30.0,
+        "unit": "hour",
+        "notes": "Only when the scope names the time (e.g. 3 hours = first hour + 2). Never invented. Not the emergency rate."
+      },
+      {
+        "item": "Drywall patch paint-ready (labor)",
+        "price_low": 25.0,
+        "price_high": 25.0,
+        "unit": "sq ft",
+        "notes": "Paint-ready, not painted. Hole counts stay on the Small drywall patch lines."
+      },
+      {
+        "item": "Vanity plumbing run (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": ""
+      },
+      {
+        "item": "Hang standalone mirror (labor)",
+        "price_low": 40.0,
+        "price_high": 40.0,
+        "unit": "each",
+        "notes": "Not a medicine cabinet, a mirror / light combo or a mirrored door."
+      },
+      {
+        "item": "Washer / dryer reinstall on existing hookups (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "pair",
+        "notes": "New hookups, a new circuit or vent, or one machine alone is not this line."
+      },
+      {
+        "item": "Install 5-1/4 in baseboard (labor)",
+        "price_low": 3.0,
+        "price_high": 3.0,
+        "unit": "lf",
+        "notes": ""
+      },
+      {
+        "item": "Install threshold (labor)",
+        "price_low": 30.0,
+        "price_high": 30.0,
+        "unit": "each",
+        "notes": "Not an exterior door threshold or sill."
+      },
+      {
+        "item": "Washer or dryer reinstall on existing hookups (labor)",
+        "price_low": 50.0,
+        "price_high": 50.0,
+        "unit": "each",
+        "notes": ""
+      },
+      {
+        "item": "Baseboard removal (labor)",
+        "price_low": 1.0,
+        "price_high": 1.0,
+        "unit": "lf",
+        "notes": "Not an install; haul is its own line."
+      },
+      {
+        "item": "Vanity drains and supply lines (labor)",
+        "price_low": 100.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "vanity drain and supply lines\"; Full home 10 percent less: \"Yes 10 percent is right\"). Replace the drain / P-trap and both supply lines on a vanity that is replaced with no plumbing run (the run covers them). Shop: 1-1/4 in P-trap and 2 faucet supply lines per vanity."
+      },
+      {
+        "item": "Replace supply line (labor)",
+        "price_low": 30.0,
+        "price_high": 30.0,
+        "unit": "each",
+        "notes": "A new toilet, a faucet replacement and the vanity drains and supply lines line already include theirs."
+      },
+      {
+        "item": "Sink drain and P-trap replacement (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "Not a vanity reconnect (Vanity drains and supply lines)."
+      },
+      {
+        "item": "Pedestal sink install (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Includes faucet, pop-up, P-trap, 2 supply lines, caulk, leak test and disconnecting the old lav. Never with a service call, Replace supply line, or Sink drain and P-trap replacement on top."
+      },
+      {
+        "item": "Wall-hung sink install (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Includes faucet, pop-up, P-trap, 2 supply lines, caulk, leak test and disconnecting the old lav. Never with a service call, Replace supply line, or Sink drain and P-trap replacement on top."
+      },
+      {
+        "item": "Sink blocking retrofit (labor)",
+        "price_low": 150.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Includes faucet, pop-up, P-trap, 2 supply lines, caulk, leak test and disconnecting the old lav. Never with a service call, Replace supply line, or Sink drain and P-trap replacement on top. Its own line, on top of the sink install, when wall blocking has to be added for a wall-hung sink."
+      },
+      {
+        "item": "Replace sink faucet on existing sink (labor)",
+        "price_low": 80.0,
+        "price_high": 80.0,
+        "unit": "each",
+        "notes": "The sink stays; only the faucet is swapped. A sink install (pedestal / wall-hung) includes its faucet: no faucet line on top. With a new kitchen sink in the job the Replace sink faucet (labor) line stays as it was."
+      },
+      {
+        "item": "Staging / scaffold for high paint work (per day)",
+        "price_low": 40.0,
+        "price_high": 40.0,
+        "unit": "day",
+        "notes": "1 day unless days are stated. Not at 9-10 ft."
+      },
+      {
+        "item": "Deck stain or seal, floor only (labor + coating)",
+        "price_low": 2.0,
+        "price_high": 2.0,
+        "unit": "sq ft",
+        "notes": "Deck floor only (L x W), never walls or ceiling. Rates include materials, labor, and a standard wash or etch. Heavy power washing, stripping, board or crack repair, railings, moisture testing and heavy degreasing bill separately."
+      },
+      {
+        "item": "Deck paint, floor only (labor + coating)",
+        "price_low": 2.0,
+        "price_high": 2.0,
+        "unit": "sq ft",
+        "notes": "Deck floor only (L x W), never walls or ceiling. Rates include materials, labor, and a standard wash or etch. Heavy power washing, stripping, board or crack repair, railings, moisture testing and heavy degreasing bill separately."
+      },
+      {
+        "item": "Patio sealer, floor only (labor + coating)",
+        "price_low": 1.0,
+        "price_high": 1.0,
+        "unit": "sq ft",
+        "notes": "Patio floor only (L x W). Rates include materials, labor, and a standard wash or etch. Heavy power washing, stripping, board or crack repair, railings, moisture testing and heavy degreasing bill separately."
+      },
+      {
+        "item": "Patio paint or coating, floor only (labor + coating)",
+        "price_low": 1.72,
+        "price_high": 1.29,
+        "unit": "sq ft",
+        "notes": "Patio floor only (L x W). Rates include materials, labor, and a standard wash or etch. Heavy power washing, stripping, board or crack repair, railings, moisture testing and heavy degreasing bill separately."
+      },
+      {
+        "item": "Garage floor paint (labor + coating)",
+        "price_low": 1.73,
+        "price_high": 1.28,
+        "unit": "sq ft",
+        "notes": "Garage floor only, no walls. Rates include materials, labor, and a standard wash or etch. Heavy power washing, stripping, board or crack repair, railings, moisture testing and heavy degreasing bill separately."
+      },
+      {
+        "item": "Garage floor epoxy, 2-part (labor + coating)",
+        "price_low": 3.0,
+        "price_high": 3.0,
+        "unit": "sq ft",
+        "notes": "Garage floor only, no walls. Rates include materials, labor, and a standard wash or etch. Heavy power washing, stripping, board or crack repair, railings, moisture testing and heavy degreasing bill separately."
+      }
+    ],
+    "cleanout_dumpsters": [
+      {
+        "item": "Dumpster 20\u201330 yd (delivery + haul + base tonnage)",
+        "price_low": 150.0,
+        "price_high": 250.0,
+        "unit": "each",
+        "notes": "Only when a box is coming. Do not also charge a haul line."
+      }
+    ],
+    "cleanout": [
+      {
+        "item": "Light cleanout (path clear / light clutter, 1 floor or garage-ish)",
+        "price_low": 250.0,
+        "price_high": 400.0,
+        "unit": "package",
+        "notes": "Able-to-work path; not a full empty. Usual: 1 dumpster 20\u201330 yd. Never with Haul trash / Trash removal / Haul to dump",
+        "stage": "rough"
+      },
+      {
+        "item": "Medium cleanout (typical occupied row, several rooms cluttered)",
+        "price_low": 500.0,
+        "price_high": 1000.0,
+        "unit": "package",
+        "notes": "Most rooms accessible after. Usual: 2 dumpsters 20\u201330 yd. Never with Haul trash / Trash removal / Haul to dump",
+        "stage": "rough"
+      },
+      {
+        "item": "Heavy cleanout (whole house packed, multi-day)",
+        "price_low": 1000.0,
+        "price_high": 2000.0,
+        "unit": "package",
+        "notes": "Full clear-to-work; packed-house default if \"lot of junk.\" Usual: 3 dumpsters 20\u201330 yd + 1 overage. Never with Haul trash / Trash removal / Haul to dump",
+        "stage": "rough"
+      },
+      {
+        "item": "Hoarder / extreme cleanout (blocked rooms, biohazard risk, crew)",
+        "price_low": 2000.0,
+        "price_high": 4000.0,
+        "unit": "package",
+        "notes": "Extreme only. Usual: 4 dumpsters 20\u201330 yd + 1 overage. Never with Haul trash / Trash removal / Haul to dump. Do not use for normal systems / rough jobs",
+        "stage": "rough"
+      },
+      {
+        "item": "Heavy cleanout dumpster overage / hard junk allowance",
+        "price_low": 250.0,
+        "price_high": 500.0,
+        "unit": "allowance",
+        "notes": "Extra loads, mattresses, appliances, overweight tons. Pair with a sized cleanout package + dumpster qty",
+        "stage": "rough"
+      }
+    ],
+    "heating": [
+      {
+        "item": "Gas boiler / hot-water heat replace (like-for-like)",
+        "price_low": 1500.0,
+        "price_high": 2500.0,
+        "unit": "each",
+        "notes": "Gas only. Keep radiators/distribution unless estimate says convert. No oil\u2192gas conversion in this line. Chimney/vent is separate line",
+        "stage": "rough"
+      },
+      {
+        "item": "Chimney / vent / combustion-air work with boiler",
+        "price_low": 250.0,
+        "price_high": 600.0,
+        "unit": "each",
+        "notes": "Use with gas boiler swap when shared chimney or vent rework needed",
+        "stage": "rough"
+      }
+    ],
+    "permits": [
+      {
+        "item": "Permit service: pull permits & meet inspectors",
+        "price_low": 150.0,
+        "price_high": 250.0,
+        "unit": "package",
+        "notes": "Township permit and inspection fees are paid by the customer, not in this line. Stage: Rough-in.",
+        "stage": "rough"
+      }
+    ],
+    "masonry": [
+      {
+        "item": "Repoint brick / masonry repair (labor)",
+        "price_low": 5.0,
+        "price_high": 8.0,
+        "unit": "sqft",
+        "stage": "rough",
+        "notes": "Selective repoint/patch. Scaffold/access extra if needed"
+      },
+      {
+        "item": "Rebuild masonry step / pier (labor)",
+        "price_low": 150.0,
+        "price_high": 250.0,
+        "unit": "each",
+        "stage": "rough",
+        "notes": "Like-for-like small rebuild. Not full facade"
+      },
+      {
+        "item": "Cut / patch masonry opening for door or window (labor)",
+        "price_low": 100.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "stage": "rough",
+        "notes": "Opening only; door/window install is Close-in"
+      }
+    ],
+    "hvac": [
+      {
+        "item": "Replace gas furnace like-for-like (labor + commodity allowance)",
+        "unit": "each",
+        "price_low": 1000.0,
+        "price_high": 1500.0,
+        "notes": "Furnace only. Not heat pump. Flue/vent extra if needed",
+        "stage": "rough"
+      },
+      {
+        "item": "Central AC condenser + coil replace (labor)",
+        "unit": "each",
+        "price_low": 750.0,
+        "price_high": 1500.0,
+        "notes": "Like-for-like. Line-set reuse when possible. Material by owner unless included",
+        "stage": "rough"
+      },
+      {
+        "item": "Heat pump replace like-for-like (labor)",
+        "unit": "each",
+        "price_low": 1000.0,
+        "price_high": 2000.0,
+        "notes": "Ducted or packaged. Mini-split heads are separate line",
+        "stage": "rough"
+      },
+      {
+        "item": "Ductwork rough / modify (labor)",
+        "unit": "lin ft",
+        "price_low": 3.0,
+        "price_high": 7.43,
+        "notes": "Trunk/branch modify. Not a full new duct system design fee",
+        "stage": "rough"
+      },
+      {
+        "item": "Mini-split install per head (labor)",
+        "unit": "each",
+        "price_low": 250.0,
+        "price_high": 400.0,
+        "notes": "Labor per indoor head. Condenser separate if not in heat-pump line",
+        "stage": "rough"
+      },
+      {
+        "item": "Thermostat install / replace (labor)",
+        "unit": "each",
+        "price_low": 25.0,
+        "price_high": 60.0,
+        "notes": "Stat by owner unless included",
+        "stage": "finish"
+      },
+      {
+        "item": "Supply / return register install (labor)",
+        "unit": "each",
+        "price_low": 15.0,
+        "price_high": 25.0,
+        "notes": "Register by owner",
+        "stage": "finish"
+      }
+    ],
+    "exterior": [
+      {
+        "item": "Install vinyl or fiber-cement siding (labor)",
+        "unit": "sq ft",
+        "price_low": 2.0,
+        "price_high": 4.0,
+        "notes": "Siding by owner. Wrap/housewrap commodity as noted",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install seamless gutters, 1st story (gutter supplied)",
+        "unit": "lin ft",
+        "price_low": 4.0,
+        "price_high": 5.0,
+        "notes": "5-inch seamless aluminum, gutter supplied, installed.",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install seamless gutters, 2nd story (gutter supplied)",
+        "unit": "lin ft",
+        "price_low": 5.0,
+        "price_high": 6.0,
+        "notes": "5-inch seamless aluminum, gutter supplied, installed.",
+        "stage": "close_in"
+      },
+      {
+        "item": "6-inch gutter upcharge",
+        "unit": "lin ft",
+        "price_low": 1.74,
+        "price_high": 2.0,
+        "notes": "5-inch seamless aluminum, gutter supplied, installed.",
+        "stage": "close_in"
+      },
+      {
+        "item": "Remove and haul away old gutters",
+        "unit": "flat",
+        "price_low": 60.0,
+        "price_high": 80.0,
+        "notes": "5-inch seamless aluminum, gutter supplied, installed.",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install downspout",
+        "unit": "each",
+        "price_low": 20.0,
+        "price_high": 25.0,
+        "notes": "5-inch seamless aluminum, gutter supplied, installed.",
+        "stage": "close_in"
+      },
+      {
+        "item": "Replace fascia / soffit (labor)",
+        "unit": "lin ft",
+        "price_low": 2.39,
+        "price_high": 5.0,
+        "notes": "Material by owner",
+        "stage": "close_in"
+      },
+      {
+        "item": "Exterior stucco repair (labor)",
+        "unit": "sq ft",
+        "price_low": 3.0,
+        "price_high": 6.0,
+        "notes": "Patch/repair. Full re-stucco quote separately if whole elevation",
+        "stage": "rough"
+      },
+      {
+        "item": "Foundation waterproofing / dampproof (labor)",
+        "unit": "sq ft",
+        "price_low": 2.38,
+        "price_high": 5.0,
+        "notes": "Exterior foundation wall. Excavation/haul separate if needed",
+        "stage": "rough"
+      }
+    ],
+    "soft_costs": [
+      {
+        "item": "Job contingency allowance",
+        "unit": "percent",
+        "price_low": 5.0,
+        "price_high": 10.0,
+        "notes": "OPT-IN only when job says contingency / allowance %. Applied to labor subtotal. Not overhead/profit",
+        "stage": "multi"
+      },
+      {
+        "item": "Site supervision / PM (labor)",
+        "unit": "day",
+        "price_low": 100.0,
+        "price_high": 150.0,
+        "notes": "OPT-IN when job asks supervision / PM / superintendent days",
+        "stage": "multi"
+      },
+      {
+        "item": "Temporary protection / dust barrier (labor)",
+        "unit": "package",
+        "price_low": 80.0,
+        "price_high": 200.0,
+        "notes": "OPT-IN: ZipWall / floor protection / containment as scoped",
+        "stage": "rough"
+      },
+      {
+        "item": "Portable toilet / temp facilities",
+        "unit": "week",
+        "price_low": 50.0,
+        "price_high": 100.0,
+        "notes": "OPT-IN when job asks porta-john / temp facilities",
+        "stage": "rough"
+      }
+    ],
+    "windows": [
+      {
+        "item": "Install pre-hung window \u2014 small (labor)",
+        "price_low": 60.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Small awning/casement / ~up to 2\u00d73. New/pre-hung opening",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install pre-hung window \u2014 medium (labor)",
+        "price_low": 80.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Standard double-hung / ~3\u00d74\u20133\u00d75. New/pre-hung opening",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install pre-hung window \u2014 large (labor)",
+        "price_low": 100.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Large DH / ~4\u00d75\u20134\u00d76. New/pre-hung opening",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install pre-hung window \u2014 picture (labor)",
+        "price_low": 150.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Fixed picture / large single lite. New/pre-hung opening",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install pre-hung window \u2014 bay / bow (labor)",
+        "price_low": 250.0,
+        "price_high": 400.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Bay/bow unit. Opening/header by others unless noted",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install replacement window \u2014 small (labor)",
+        "price_low": 75.0,
+        "price_high": 100.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Insert/replace in existing frame. Small ~up to 2\u00d73",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install replacement window \u2014 medium (labor)",
+        "price_low": 80.0,
+        "price_high": 150.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Insert/replace. Standard DH ~3\u00d74\u20133\u00d75. Default when job says replace windows with no size",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install replacement window \u2014 large (labor)",
+        "price_low": 150.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Insert/replace. Large ~4\u00d75\u20134\u00d76",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install replacement window \u2014 picture (labor)",
+        "price_low": 150.0,
+        "price_high": 200.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Fixed picture replacement",
+        "stage": "close_in"
+      },
+      {
+        "item": "Install replacement window \u2014 bay / bow (labor)",
+        "price_low": 300.0,
+        "price_high": 500.0,
+        "unit": "each",
+        "notes": "Labor; window by owner. Bay/bow replacement. Structural sill/header extra unless noted",
+        "stage": "close_in"
+      }
+    ]
+  }
+}

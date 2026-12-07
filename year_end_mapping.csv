@@ -1,0 +1,18 @@
+match,kind,line,label,treatment,note
+Income:Other income,exact,EXCLUDE,Bank interest,exclude,Bank interest is not a Schedule C receipt.
+Income:,prefix,1,Gross receipts,receipt,Job income.
+Overhead:Advertising,exact,8,Advertising,expense,Advertising spend.
+Overhead:Bank fees,exact,27a,Other expenses,expense,Bank fees.
+Overhead:Merchant fees,exact,10,Commissions and fees,expense,Card processing fees.
+Overhead:Insurance,exact,15,Insurance,insurance,Business liability insurance.
+Overhead:Meals,exact,24b,Deductible meals,meals,Half of the book amount is the meals deduction.
+Overhead:Misc,exact,,Misc,needs,Not put on a Schedule C line until the owner says where it belongs.
+Overhead:Phone / software,exact,25,Utilities,phone,Split phone from software.
+Overhead:Tools,exact,22,Supplies,expense,Small tools.
+Overhead:Licenses,exact,23,Taxes and licenses,expense,License and registration.
+Overhead:Truck,exact,9,Car and truck expenses,truck,Vehicle costs.
+Overhead:Tolls and parking,exact,9,Car and truck expenses,tolls,Tolls and parking.
+COGS:Materials,prefix,,Materials,materials,Materials.
+COGS:Subcontractors,exact,11,Contract labor,subs,Subcontractor payments.
+COGS:Dump / disposal,exact,27a,Other expenses,expense,Dumpster and disposal.
+COGS:Permits / fees,exact,23,Taxes and licenses,expense,Permits.

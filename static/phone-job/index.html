@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#F7F5F2">
+  <title>This job</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>This job</h1>
+      <div class="rule"></div>
+      <p class="job-name" id="job-name">Pick a job</p>
+      <p class="muted" id="job-work"></p>
+      <p class="status" id="status">On this phone until it can file.</p>
+    </header>
+    <main id="main"></main>
+  </div>
+  <nav aria-label="Job sections">
+    <button type="button" data-section="home">Home</button>
+    <button type="button" data-section="photo">Photo</button>
+    <button type="button" data-section="punch">Punch</button>
+    <button type="button" data-section="change">Change</button>
+    <button type="button" data-section="money">Pay</button>
+  </nav>
+  <script src="queue.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

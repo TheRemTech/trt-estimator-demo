@@ -1,0 +1,59 @@
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+port = 8501
+enableCORS = true
+enableXsrfProtection = true
+enableStaticServing = true
+
+# Warm paper shell from the 2026-10-05 Superdesign gold design.
+# Primary buttons are gold with ink text (ui_style.py forces the ink label).
+[theme]
+base = "light"
+primaryColor = "#C4A35A"
+backgroundColor = "#F3EEE4"
+secondaryBackgroundColor = "#FBF8F2"
+codeBackgroundColor = "#E8E1D2"
+textColor = "#1F1A14"
+linkColor = "#1F1A14"
+borderColor = "#D3CABA"
+codeTextColor = "#1F1A14"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "4px"
+buttonRadius = "4px"
+
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&display=swap"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "20px", "16px", "15px", "14px", "13px"]
+headingFontWeights = [400, 600, 600, 500, 500, 500]
+linkUnderline = false
+
+greenColor = "#5E7A58"
+redColor = "#8C4A3E"
+yellowColor = "#C4A35A"
+orangeColor = "#A06A32"
+blueColor = "#5C6B78"
+violetColor = "#6E6758"
+grayColor = "#6E6A62"
+
+dataframeHeaderBackgroundColor = "#E8E1D2"
+dataframeBorderColor = "#DDD4C4"
+
+[theme.sidebar]
+backgroundColor = "#E8E1D2"
+secondaryBackgroundColor = "#FBF8F2"
+codeBackgroundColor = "#E8E1D2"
+textColor = "#1F1A14"
+borderColor = "#DDD4C4"
+primaryColor = "#C4A35A"

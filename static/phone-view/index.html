@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#F7F5F2">
+  <title>Jobs</title>
+  <link rel="manifest" href="manifest.webmanifest?v=3">
+  <link rel="apple-touch-icon" href="../apple-touch-icon-jobs.png">
+  <link rel="stylesheet" href="styles.css?v=14">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <button type="button" class="refresh-btn" id="refresh-btn" aria-label="Refresh jobs">↻</button>
+      <h1 id="title">Jobs</h1>
+      <div class="rule"></div>
+      <p class="badge" id="badge">Online</p>
+      <p class="muted" id="status"></p>
+    </header>
+    <main id="main" aria-busy="true">
+      <p class="muted" id="jobs-loading">Loading jobs…</p>
+      <div class="job-loading" aria-hidden="true"></div>
+      <div class="job-loading" aria-hidden="true"></div>
+    </main>
+    <p class="muted" id="app-version"></p>
+  </div>
+  <nav aria-label="Phone sections">
+    <button type="button" data-screen="list">Jobs</button>
+    <button type="button" data-screen="job">On site</button>
+    <button type="button" data-screen="pay">Payment</button>
+    <button type="button" data-screen="change">Change</button>
+    <button type="button" data-screen="miles">Mileage</button>
+  </nav>
+  <script src="queue.js?v=4"></script>
+  <script src="app.js?v=66"></script>
+</body>
+</html>

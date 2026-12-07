@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "framing_nails_formula": {
+    "formula_enabled": true,
+    "status": "Set formula_enabled to false to put the framing nail line back on HOLD.",
+    "nails_per_stud": 8,
+    "nails_per_stud_note": "Lower it (4 = end-nail, 2 per end) if a job is end-nailed.",
+    "per_wall_lf_wood": 1.5,
+    "per_wall_lf_slab": 0.75,
+    "per_door_header": 8,
+    "per_top_plate_splice": 8,
+    "top_plate_splice_every_ft": 16,
+    "per_stair_board_per_stringer": 2,
+    "waste": 0.1
+  },
+  "shapes": {
+    "systems/rough MEP": {
+      "framing_nails": {
+        "rate": "framing_nails_formula",
+        "basis": "framing_counts",
+        "units": "pieces"
+      },
+      "finish_nails": {
+        "rate": null,
+        "basis": null,
+        "units": "pieces"
+      },
+      "drywall_screws": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      },
+      "other_fasteners": {},
+      "plastic": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      },
+      "painters_tape": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      }
+    },
+    "open-and-close": {
+      "framing_nails": {
+        "rate": "framing_nails_formula",
+        "basis": "framing_counts",
+        "units": "pieces"
+      },
+      "finish_nails": {
+        "rate": null,
+        "basis": null,
+        "units": "pieces"
+      },
+      "drywall_screws": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      },
+      "other_fasteners": {},
+      "plastic": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      },
+      "painters_tape": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      }
+    },
+    "full close-in": {
+      "framing_nails": {
+        "rate": "framing_nails_formula",
+        "basis": "framing_counts",
+        "units": "pieces"
+      },
+      "finish_nails": {
+        "rate": null,
+        "basis": null,
+        "units": "pieces"
+      },
+      "drywall_screws": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      },
+      "other_fasteners": {},
+      "plastic": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      },
+      "painters_tape": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      }
+    },
+    "finish/trim-out": {
+      "framing_nails": {
+        "rate": "framing_nails_formula",
+        "basis": "framing_counts",
+        "units": "pieces"
+      },
+      "finish_nails": {
+        "rate": null,
+        "basis": null,
+        "units": "pieces"
+      },
+      "drywall_screws": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      },
+      "other_fasteners": {},
+      "plastic": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      },
+      "painters_tape": {
+        "rate": null,
+        "basis": null,
+        "units": "retail packs"
+      }
+    }
+  },
+  "coverage": {
+    "paint-sw-superpaint-semigloss-extrawhite-1gal": {
+      "printed": "350–400 sq ft/gal @ 4 mils wet, 1.5 dry",
+      "url": "https://www.sherwin-williams.com/document/PDS/en/035777051474/",
+      "value": null,
+      "confirmed": false,
+      "basis": "sf"
+    },
+    "paint-sw-superpaint-satin-deepbase-1gal": {
+      "printed": "350–400 sq ft/gal @ 4 mils wet, 1.5 dry",
+      "url": "https://www.sherwin-williams.com/document/PDS/en/035777858974/",
+      "value": null,
+      "confirmed": false,
+      "basis": "sf"
+    },
+    "paint-kilz-pva-primer-1gal": {
+      "printed": "Up to 400 sq ft/gal; KILZ answer on HD says 300–400",
+      "url": "https://www.homedepot.com/p/KILZ-1-Gal-White-Interior-PVA-Drywall-Primer-PX01001/202837010",
+      "value": null,
+      "confirmed": false,
+      "basis": "sf"
+    },
+    "easy-sand-5": {
+      "printed": "340 sq ft / 18-lb bag; HD specification (not skim coating)",
+      "url": "https://www.homedepot.com/p/USG-Sheetrock-Brand-18-lb-Easy-Sand-5-Lightweight-Setting-Type-Joint-Compound-384211/202329628",
+      "value": null,
+      "confirmed": false,
+      "basis": "sf"
+    },
+    "plus3-ready-mix": {
+      "printed": "500 sq ft / 4.5-gal pail; HD specification",
+      "url": "https://www.homedepot.com/p/USG-Sheetrock-Brand-4-5-gal-Plus-3-Ready-Mixed-Joint-Compound-381466/100321602",
+      "value": null,
+      "confirmed": false,
+      "basis": "sf"
+    },
+    "fiba-tape": {
+      "printed": "300 linear ft/roll. No sheets-to-seams conversion published",
+      "url": "https://www.homedepot.com/p/Saint-Gobain-ADFORS-FibaTape-Perfect-Finish-1-7-8-in-x-300-ft-Self-Adhesive-Mesh-Drywall-Joint-Tape-FDW8653-U/100671080",
+      "value": null,
+      "confirmed": false,
+      "basis": "seam_lf"
+    },
+    "caulk-dap-alex-plus-10oz": {
+      "printed": "55 linear ft per 10.1-fl-oz tube at 3/16-inch diameter bead",
+      "url": "https://www.dap.com/media/3430/alex-plus-acrylic-latex-caulk-white_tds_11-7-22.pdf",
+      "value": null,
+      "confirmed": false,
+      "basis": "caulk_lf"
+    }
+  }
+}

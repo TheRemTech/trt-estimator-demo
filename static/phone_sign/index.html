@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { margin: 0; font: 16px/1.3 system-ui, "Segoe UI", sans-serif; color: #1C1B19; }
+    canvas {
+      width: 100%;
+      height: 180px;
+      background: #fff;
+      border: 1px solid #E3DCD0;
+      border-radius: 6px;
+      touch-action: none;
+    }
+    button {
+      min-height: 56px;
+      width: 100%;
+      margin-top: 8px;
+      border-radius: 6px;
+      font: inherit;
+      font-weight: 600;
+      touch-action: manipulation;
+    }
+    #use { background: #C4A35A; color: #1F1A14; border: 0; }
+    #clear { background: #fff; border: 1px solid #E3DCD0; }
+  </style>
+</head>
+<body>
+  <canvas id="sign" width="1000" height="360"></canvas>
+  <button type="button" id="clear">Clear</button>
+  <button type="button" id="use">Use this signature</button>
+  <script>
+    function send(type, extra) {
+      var msg = { isStreamlitMessage: true, type: type };
+      if (extra) {
+        Object.keys(extra).forEach(function (key) { msg[key] = extra[key]; });
+      }
+      window.parent.postMessage(msg, "*");
+    }
+    var canvas = document.getElementById("sign");
+    var ctx = canvas.getContext("2d");
+    ctx.lineWidth = 4;
+    ctx.lineCap = "round";
+    ctx.strokeStyle = "#1C1B19";
+    var drawing = false;
+    function pos(ev) {
+      var rect = canvas.getBoundingClientRect();
+      var src = ev.touches ? ev.touches[0] : ev;
+      return {
+        x: ((src.clientX - rect.left) / rect.width) * canvas.width,
+        y: ((src.clientY - rect.top) / rect.height) * canvas.height,
+      };
+    }
+    function start(ev) {
+      drawing = true;
+      var p = pos(ev);
+      ctx.beginPath();
+      ctx.moveTo(p.x, p.y);
+      ev.preventDefault();
+    }
+    function move(ev) {
+      if (!drawing) return;
+      var p = pos(ev);
+      ctx.lineTo(p.x, p.y);
+      ctx.stroke();
+      ev.preventDefault();
+    }
+    canvas.addEventListener("pointerdown", start);
+    canvas.addEventListener("pointermove", move);
+    canvas.addEventListener("pointerup", function () { drawing = false; });
+    canvas.addEventListener("pointerleave", function () { drawing = false; });
+    document.getElementById("clear").addEventListener("click", function () {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    });
+    document.getElementById("use").addEventListener("click", function () {
+      var data = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+      var used = false;
+      for (var i = 3; i < data.length; i += 16) {
+        if (data[i] !== 0) { used = true; break; }
+      }
+      if (!used) return;
+      var id = (window.crypto && crypto.randomUUID)
+        ? crypto.randomUUID().replace(/-/g, "")
+        : "sign" + Date.now().toString(16);
+      send("streamlit:setComponentValue", {
+        value: { client_id: id, signature_png_b64: canvas.toDataURL("image/png") },
+        dataType: "json",
+      });
+    });
+    function height() {
+      send("streamlit:setFrameHeight", { height: document.body.scrollHeight || 280 });
+    }
+    window.addEventListener("message", function (event) {
+      if (!event.data || event.data.type !== "streamlit:render") return;
+      height();
+    });
+    send("streamlit:componentReady", { apiVersion: 1 });
+    height();
+  </script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Shop launcher (run.sh) installs these. Same versions as requirements.in.
+# The full pinned tree, with checksums, is requirements.lock.
+streamlit==1.66.1
+pandas==3.0.5
+openpyxl==3.1.5
+requests==2.34.2
+ollama==0.6.2
+# Hosted invoice pay links. The key stays in the environment.
+stripe==16.0.0
+# HEIC job-site photos. A missing install refuses HEIC only.
+pillow-heif==1.3.0

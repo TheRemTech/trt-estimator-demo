@@ -1,0 +1,18 @@
+{
+  "systems": {
+    "total": 13125.0,
+    "lines": 4
+  },
+  "open_close": {
+    "total": 7518.0,
+    "lines": 1
+  },
+  "full_close_in": {
+    "total": 10371.0,
+    "lines": 3
+  },
+  "finish": {
+    "total": 3124.5,
+    "lines": 6
+  }
+}

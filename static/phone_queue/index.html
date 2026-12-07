@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { margin: 0; font: 15px/1.3 system-ui, "Segoe UI", sans-serif; color: #1C1B19; }
+    p { margin: 0; }
+    button {
+      display: block;
+      width: 100%;
+      min-height: 56px;
+      margin-top: 8px;
+      border: 1px solid #E3DCD0;
+      border-radius: 6px;
+      background: #fff;
+      color: #1C1B19;
+      font: inherit;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+    <p id="msg"></p>
+    <button type="button" id="again" hidden>File again into this job</button>
+  <script>
+    var DB_NAME = "trt-phone-job";
+    var STORE = "outbox";
+    var args = {};
+    var sent = "";
+    var attempt = 0;
+
+    function send(type, extra) {
+      var msg = { isStreamlitMessage: true, type: type };
+      if (extra) {
+        Object.keys(extra).forEach(function (key) { msg[key] = extra[key]; });
+      }
+      window.parent.postMessage(msg, "*");
+    }
+
+    function openDb() {
+      return new Promise(function (resolve, reject) {
+        var req = indexedDB.open(DB_NAME, 1);
+        req.onupgradeneeded = function () {
+          if (!req.result.objectStoreNames.contains(STORE)) {
+            req.result.createObjectStore(STORE, { keyPath: "client_id" });
+          }
+        };
+        req.onsuccess = function () { resolve(req.result); };
+        req.onerror = function () { reject(req.error); };
+      });
+    }
+
+    function readAll() {
+      return openDb().then(function (db) {
+        return new Promise(function (resolve, reject) {
+          var req = db.transaction(STORE, "readonly").objectStore(STORE).getAll();
+          req.onsuccess = function () { resolve(req.result || []); };
+          req.onerror = function () { reject(req.error); };
+        });
+      });
+    }
+
+    function remove(ids) {
+      if (!ids || !ids.length) return Promise.resolve();
+      return openDb().then(function (db) {
+        return new Promise(function (resolve, reject) {
+          var tx = db.transaction(STORE, "readwrite");
+          var store = tx.objectStore(STORE);
+          ids.forEach(function (id) { if (id) store.delete(id); });
+          tx.oncomplete = function () { resolve(); };
+          tx.onerror = function () { reject(tx.error); };
+        });
+      });
+    }
+
+    function height() {
+      send("streamlit:setFrameHeight", { height: document.body.scrollHeight || 28 });
+    }
+
+    function flush() {
+      var ack = Array.isArray(args.ack) ? args.ack : [];
+      remove(ack).then(readAll).then(function (items) {
+        var mine = items.filter(function (item) {
+          return item && item.client_id && item.job_key === args.job_key && String(item.year) === String(args.year) && item.work === args.work;
+        });
+        var msg = document.getElementById("msg");
+        var again = document.getElementById("again");
+        if (!mine.length) {
+          msg.textContent = "";
+          again.hidden = true;
+          sent = "";
+          height();
+          return;
+        }
+        msg.textContent = mine.length + " waiting on this phone. Tap File again to put them in this job.";
+        var next = mine[0];
+        again.hidden = sent !== next.client_id;
+        height();
+        if (sent === next.client_id) return;
+        sent = next.client_id;
+        attempt += 1;
+        var body = next.body || {};
+        var value = { client_id: next.client_id, kind: next.kind, attempt: attempt };
+        Object.keys(body).forEach(function (key) { value[key] = body[key]; });
+        send("streamlit:setComponentValue", { value: value, dataType: "json" });
+      }).catch(function () {
+        document.getElementById("msg").textContent = "";
+        height();
+      });
+    }
+
+    document.getElementById("again").addEventListener("click", function () {
+      sent = "";
+      flush();
+    });
+
+    window.addEventListener("message", function (event) {
+      if (!event.data || event.data.type !== "streamlit:render") return;
+      args = event.data.args || {};
+      flush();
+    });
+
+    send("streamlit:componentReady", { apiVersion: 1 });
+  </script>
+</body>
+</html>

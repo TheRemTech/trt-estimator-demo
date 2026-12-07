@@ -1,0 +1,19 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+customers.json
+customers.json.*
+mileage.json*
+books_config.json
+last_estimate.json*
+estimate-opened.json*
+*.gnucash
+
+# Recreated at runtime if the rate-card updater runs
+rate_card_update_state.json
+.rate_card_update_state.json.lock

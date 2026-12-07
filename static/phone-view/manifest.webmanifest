@@ -1,0 +1,16 @@
+{
+  "name": "TRT jobs",
+  "short_name": "Jobs",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F5F2",
+  "theme_color": "#F7F5F2",
+  "icons": [
+    {
+      "src": "../icon-192-jobs.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
