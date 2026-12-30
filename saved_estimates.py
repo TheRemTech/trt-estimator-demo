@@ -3594,7 +3594,7 @@ def create_change_order_from_estimate(
     root: Optional[Path] = None,
     status: str = "draft",
 ) -> tuple[Path, dict | None]:
-    """New Sample workbook under estimates/. Does not write close.txt billed.
+    """New ChangeOrder workbook under estimates/. Does not write close.txt billed.
 
  Allocates a company CO number unless TEST*. Status starts draft (or approved).
  """

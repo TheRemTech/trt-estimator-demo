@@ -22,7 +22,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Callable, Optional
 
-SHEET_ID = "12MAeIKZn4XF63DTchrs-lTVlrUqrex2h8WbyIrF9oWI"
+SHEET_ID = os.environ.get("TRT_CRM_SHEET_ID", "").strip()
 SCOPE = "https://www.googleapis.com/auth/spreadsheets"
 VALUES_URL = "https://sheets.googleapis.com/v4/spreadsheets/{sheet_id}/values/{range_name}"
 TOKENINFO_URL = "https://oauth2.googleapis.com/tokeninfo"
@@ -948,6 +948,8 @@ def fetch_values(
 ) -> list[dict]:
     """Read a sheet with a bearer token. No browser and no cookie header."""
     _require_flag()
+    if not str(sheet_id or "").strip():
+        raise CrmSyncError("No CRM sheet id is set.")
     if not str(range_name or "").strip():
         range_name = sheet_range()
     secret = _verify_scope(token, http)
@@ -1039,6 +1041,8 @@ class GoogleSheet:
     """Sheets API client. Callers pass a fixture id in tests. No browser."""
 
     def __init__(self, token: str, *, sheet_id: str, http: Callable, range_name: str = ""):
+        if not str(sheet_id or "").strip():
+            raise CrmSyncError("No CRM sheet id is set.")
         self.http = http
         self.token = _verify_scope(token, http)
         self.sheet_id = sheet_id

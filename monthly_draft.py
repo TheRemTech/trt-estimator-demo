@@ -56,7 +56,7 @@ _OFFER = re.compile(
     r"for free|free of charge|at no (?:extra )?(?:cost|charge)|no[- ]cost|"
     r"save (?:up to |\$|\d)|savings of|buy one|bonus|off (?:any|your|all|every) )",
     re.IGNORECASE)
-_DATE = re.compile(r"\b(?:january|february|march|Sample|june|july|august|september|october|november|december|"
+_DATE = re.compile(r"\b(?:january|february|march|may|june|july|august|september|october|november|december|"
                    r"(?:jan|feb|mar|apr|jun|jul|aug|sept?|oct|nov|dec)\.?\s+\d{1,2}|"
                    r"monday|tuesday|wednesday|thursday|friday|saturday|sunday|today only|tomorrow|deadline|"
                    r"expires?|ends (?:on|soon)|this week only|\d{1,2}/\d{1,2}(?:/\d{2,4})?)\b", re.IGNORECASE)

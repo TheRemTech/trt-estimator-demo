@@ -2029,12 +2029,12 @@ def close_fields_from_sheet(xlsx_bytes: bytes) -> dict[str, str]:
 
 
 def doc_kind(doc_type: str) -> str:
-    """Normalize ESTIMATE / INVOICE / CHANGE_ORDER → Estimate / Invoice / Sample."""
+    """Normalize ESTIMATE / INVOICE / CHANGE_ORDER → Estimate / Invoice / ChangeOrder."""
     dt = str(doc_type or "").strip().casefold()
     if dt.startswith("inv"):
         return "Invoice"
     if dt.startswith("change"):
-        return "Sample"
+        return "ChangeOrder"
     return "Estimate"
 
 
@@ -2234,7 +2234,7 @@ def save_books_xlsx(
             },
         )
         name_slug = last_name
-        if kind == "Sample" and is_change_order_work(work):
+        if kind == "ChangeOrder" and is_change_order_work(work):
             name_slug = _normalize_work_slug(work)
         # Round 19: every TEST estimate shares this folder and its file name carries no job, so a New estimate
         # for job B with the same content landed on job A's file (and its sidecar). A matching file is kept only when
@@ -2264,7 +2264,7 @@ def save_books_xlsx(
         )
         payload = add_close_sheet(data, read_close_txt(close_path))
     else:
-        # Estimate and Sample: stub close only; never bill from a CO save.
+        # Estimate and ChangeOrder: stub close only; never bill from a CO save.
         if not close_path.exists() or not any(str(existing.get(k) or "").strip() for k in CLOSE_FIELDS):
             write_close_txt(
                 close_path,
