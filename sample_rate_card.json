@@ -83,14 +83,14 @@
       },
       {
         "item": "Prime new drywall (labor)",
-        "price_low": 9000000,
+        "price_low": 0.4,
         "price_high": 0.57,
         "unit": "sqft",
         "notes": "Gen/KBB/FH/Water: Qty = drywall sf (walls + ceiling + soffit), not floor sf | Paint shop: Labor. Qty = drywall sf, not floor sf."
       },
       {
         "item": "Paint interior walls 2 finish coats (labor)",
-        "price_low": 9250000.0,
+        "price_low": 1.1,
         "price_high": 1.58,
         "unit": "sqft",
         "notes": "Gen/KBB/FH/Water: Walls only. no blended 'Paint' line. In-between heights use the tier below. The sf does not change; materials follow area only."
@@ -214,8 +214,8 @@
       },
       {
         "item": "Cement board at wet walls (labor)",
-        "price_low": 1.0,
-        "price_high": 9500000.0,
+        "price_low": 1.5,
+        "price_high": 2.25,
         "unit": "sqft",
         "stage": "close_in",
         "notes": "Close-in wet substrate. Waterproofing membrane separate if used"
@@ -1132,7 +1132,7 @@
       {
         "item": "Install handrail / newel (labor)",
         "unit": "lin ft",
-        "price_low": 9750000.0,
+        "price_low": 8.0,
         "price_high": 15.0,
         "notes": "Rail/newel by owner",
         "stage": "finish"
@@ -1291,8 +1291,8 @@
       },
       {
         "item": "Tile removal \u2014 floor (labor)",
-        "price_low": 1.71,
-        "price_high": 1.3,
+        "price_low": 1.3,
+        "price_high": 1.71,
         "unit": "sq ft",
         "notes": "Outside a gut. Floor tile tear-out."
       },
@@ -1312,8 +1312,8 @@
       },
       {
         "item": "Install baseboard (labor)",
-        "price_low": 2.59,
-        "price_high": 2.42,
+        "price_low": 2.42,
+        "price_high": 2.59,
         "unit": "lf",
         "notes": "Install only."
       },
@@ -1711,15 +1711,15 @@
       },
       {
         "item": "Patio paint or coating, floor only (labor + coating)",
-        "price_low": 1.72,
-        "price_high": 1.29,
+        "price_low": 1.29,
+        "price_high": 1.72,
         "unit": "sq ft",
         "notes": "Patio floor only (L x W). Rates include materials, labor, and a standard wash or etch. Heavy power washing, stripping, board or crack repair, railings, moisture testing and heavy degreasing bill separately."
       },
       {
         "item": "Garage floor paint (labor + coating)",
-        "price_low": 1.73,
-        "price_high": 1.28,
+        "price_low": 1.28,
+        "price_high": 1.73,
         "unit": "sq ft",
         "notes": "Garage floor only, no walls. Rates include materials, labor, and a standard wash or etch. Heavy power washing, stripping, board or crack repair, railings, moisture testing and heavy degreasing bill separately."
       },
