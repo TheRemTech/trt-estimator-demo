@@ -15,7 +15,7 @@ A few things it actually does today:
 - Shop takeoff: a materials list and a pack-the-truck checklist for that job. It does not place orders or check out for me.
 - Invoices, change orders, and payment allocation, including pay links when I generate them.
 - Customers, jobs, and follow-ups in the same app.
-- A Books page where a local Qwen model proposes GnuCash imports from bank, card, and store CSVs, as proposals only. **That page is not in this copy.** It reads my real books, so it stays private. Nothing posts to the books without my approval.
+- A Books page where a local Qwen model proposes GnuCash imports from bank, card, and store CSVs, as proposals only. **That GnuCash Books page is not in this copy.** It reads my real books, so it stays private. Nothing posts to the books without my approval. Job-folder storage (`job_books.py`), Schedule C, year-end tax summaries, and CRM sheet sync are in this copy because the rest of the demo imports them. GnuCash posting stays off.
 
 I keep a lab copy and a live copy. Changes get tests first, and they only go live when I say so. That lab/live process is mine; it is not part of this repo.
 
@@ -70,7 +70,7 @@ Required:
 Optional, not in this repo:
 
 - A local model server for the scope reader. The app calls an OpenAI-compatible API at `http://127.0.0.1:11434/v1` (or `ODS_LLM_URL` if you set it), `POST /chat/completions`. The default model file is `Qwen3.5-9B-Q4_K_M.gguf` — that is Qwen 3.5, not 2.5, and it is a llama.cpp GGUF file, not an Ollama tag. When on-demand start is on, the code health-checks `/health` and starts a Docker container named `ods-llama-server` ([llama.cpp](https://github.com/ggml-org/llama.cpp) llama-server). If that server is not up, it can fall back to [Ollama](https://ollama.com/). This demo runs with the model off (`JOB_READER_NO_QWEN=1`). The prices never come from the model.
-- [GnuCash](https://www.gnucash.org/). The Books page is private and not included.
+- [GnuCash](https://www.gnucash.org/). The GnuCash Books page is private and not included. Schedule C and year-end summary screens are in this copy; they need a GnuCash file to show real totals.
 - [n8n](https://n8n.io/), used for lead intake. The flows are not included.
 - [Stripe](https://stripe.com/), used for card payments. No keys are included, so it's off in the demo.
 
