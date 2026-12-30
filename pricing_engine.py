@@ -10742,7 +10742,7 @@ CABINET_EXTRA_ITEMS = {
     "trim": "Cabinet painting — crown, light rail and separate trim (labor)",
     "glaze": "Cabinet painting — glaze, per piece (labor)",
     "box": "Cabinet painting — interiors, per standard box (labor)",
-    "box_big": "Cabinet painting — interiors, per corner / lazy-Sample / sink / extra-wide box (labor)",
+    "box_big": "Cabinet painting — interiors, per corner / lazy Susan / sink / extra-wide box (labor)",
 }
 CABINET_TRIM_MIN_TOTAL = 50.0
 CABINET_EXTRA_HOLDS = {
@@ -10786,7 +10786,7 @@ _CAB_REPAIR_SINGLE = re.compile(
     r"\b(door|drawer(?:\s+front)?|box|(?:face\s+)?frame|cabinet|carcass|sink\s+base)\b(?!\s*s\b)(?!\s+(?:doors|drawers))", re.I)
 _CAB_LF = re.compile(r"\b(\d+(?:\.\d+)?)\s*(?:lf\b|lin(?:ear|eal)?\.?\s*(?:ft|feet|foot)\b|ft\b|feet\b|foot\b|')", re.I)
 _CAB_BOX_BIG = re.compile(
-    r"\b(\d+)\s+(?:corner|lazy[\s-]?Sample|sink|extra[\s-]?wide)s?(?:\s+base)?(?:\s+(?:box(?:es)?|cabinets?|cabs?|bases?))?\b", re.I)
+    r"\b(\d+)\s+(?:corner|lazy[\s-]?Susan|sink|extra[\s-]?wide)s?(?:\s+base)?(?:\s+(?:box(?:es)?|cabinets?|cabs?|bases?))?\b", re.I)
 _CAB_BOX = re.compile(
     r"\b(\d+)\s+(?:(?:standard|regular|glass[\s-]?(?:door|front)|open|upper|wall|base)\s+)*(?:box(?:es)?|cabinets?|cabs?)\b", re.I)
 

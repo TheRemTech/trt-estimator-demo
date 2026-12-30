@@ -38,4 +38,4 @@ Writers take a file lock and write atomically (`vendor/atomic_io.py`, `json_file
 
 ## What is not here
 
-The Books page and GnuCash tooling, the lab/live promotion scripts, the Grok Bot team, n8n flows, and every real price and customer record.
+The GnuCash Books page (`books_page.py`) is not here. Job-folder storage, Schedule C, year-end tax summaries, and CRM sync modules are included because other demo screens import them. Also not here: the lab/live promotion scripts, the Grok Bot team, n8n flows, and every real price and customer record.
